@@ -1,0 +1,9 @@
+.git/
+.gitignore
+.assetsignore
+README.md
+server.js
+wrangler.jsonc
+*.log
+assets/*.png
+assets/*.jpg
