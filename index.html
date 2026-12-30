@@ -1,474 +1,1535 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth" prefix="og: https://ogp.me/ns#">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZYN Groups | Building Industries, Designing Futures</title>
-    <meta name="description" content="Innovating across Safety, Interiors, Construction & Manufacturing.">
+    <title>ZYN GROUPS | Turnkey Builders · Commercial Projects · Zain Institute · Keyaan Chocolates</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="title" content="ZYN GROUPS | Turnkey Builders · Commercial Projects · Zain Institute · Keyaan Chocolates">
+    <meta name="description" content="ZYN GROUPS in Nellore — Project Consultancy &amp; Execution for Turnkey Projects, Commercial Projects, Interiors &amp; Designs for Builders, Inner PVC, UPVC &amp; Glass Works, Zain Institute (IT, HSE Safety &amp; CAD Academy), and Keyaan Handmade &amp; Homemade Chocolates.">
+    <meta name="keywords" content="ZynGroups, Turnkey Projects Nellore, Commercial Projects Builders, Interiors and Designs for Builders, Inner PVC Wall Paneling Ceilings, Construction Project Consultancy Vendors, Zain Institute, Keyaan Chocolates Handmade Homemade">
+    <meta name="author" content="ZYN GROUPS">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0B0B0B">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="application-name" content="ZYN GROUPS">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="business.business">
+    <meta property="og:site_name" content="ZYN GROUPS">
+    <meta property="og:title" content="ZYN GROUPS | Builders, Consultancy, Zain Institute &amp; Keyaan Chocolates">
+    <meta property="og:description" content="Turnkey &amp; Commercial Projects, Builder Interiors &amp; Designs, Inner PVC, Vendor Consultancy, Zain Institute, and Keyaan Handmade &amp; Homemade Chocolates in Nellore.">
+    <meta property="og:image" content="assets/images/service_builders.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_IN">
+
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="apple-touch-icon" href="assets/logo-icon.svg">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZYN GROUPS",
+      "description": "Project Consultancy & Execution for Turnkey Projects, Commercial Projects, Interiors & Designs for Builders, Inner PVC, UPVC & Glass Works; Zain Institute; and Keyaan Homemade & Handmade Chocolates.",
+      "image": "assets/images/service_builders.jpg",
+      "logo": "assets/logo.svg",
+      "telephone": "+919505294735",
+      "email": "zaininstitute.info@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2nd Floor, Upstairs of Spider Showroom, D.No 17, 1-91, Trunk Road (Beside KLM Fashions)",
+        "addressLocality": "Nellore",
+        "addressRegion": "Andhra Pradesh",
+        "postalCode": "524001",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.zaininstitute.org/",
+        "https://wa.me/919505294735"
+      ]
+    }
+    </script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'brand-black': '#0B0B0B',
+                    'brand-charcoal': '#171717',
+                    'brand-gold': '#D4AF37',
+                    'brand-gold-soft': '#E5C76B',
+                    'brand-gold-light': '#FFF0A5',
+                    'warm-grey': '#A8A8A8',
+                    'light-grey': '#EDEDED',
+                },
+                fontFamily: {
+                    'heading': ['"Playfair Display"', 'Georgia', 'serif'],
+                    'body': ['Inter', 'sans-serif'],
+                }
+            }
+        }
+    }
+    </script>
     
-    <!-- Custom CSS -->
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="dark-theme">
+<body class="font-body antialiased bg-brand-black text-light-grey overflow-x-hidden relative">
 
-    <!-- Loader -->
-    <div class="loader">
-        <div class="loader-logo">ZYN GROUPS</div>
-        <div class="loader-progress"></div>
+    <!-- TOP LUXURY ANNOUNCEMENT & CONTACT BAR -->
+    <div class="bg-[#111111] border-b border-white/5 py-2 px-6 text-xs text-warm-grey hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-5">
+                <span class="flex items-center space-x-1.5 text-brand-gold-soft">
+                    <i data-lucide="building-2" class="w-3.5 h-3.5"></i>
+                    <span>ZynGroups · Turnkey &amp; Commercial Builders · Zain Institute · Keyaan Chocolates</span>
+                </span>
+                <span class="text-white/20">|</span>
+                <span class="flex items-center space-x-1">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span>Trunk Road (Beside KLM Fashions), Nellore – 524001</span>
+                </span>
+            </div>
+            <div class="flex items-center space-x-4 font-medium">
+                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-brand-gold-soft hover:text-brand-gold flex items-center space-x-1 transition-colors pr-3 border-r border-white/10">
+                    <span>Zain Institute</span>
+                    <i data-lucide="external-link" class="w-3 h-3"></i>
+                </a>
+                <a href="keyaan-chocolates.html" class="text-brand-gold-soft hover:text-brand-gold transition-colors pr-3 border-r border-white/10">
+                    Keyaan Chocolates
+                </a>
+                <a href="tel:+919505294735" class="text-brand-gold hover:text-brand-gold-light flex items-center space-x-1 transition-colors">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                    <span>+91 95052 94735</span>
+                </a>
+            </div>
+        </div>
     </div>
 
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
-    <!-- Navbar -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="logo-text">ZYN</span><span class="logo-groups">GROUPS</span>
+    <!-- 1. STICKY LUXURY NAVIGATION BAR -->
+    <nav id="navbar" class="sticky top-0 w-full z-50 transition-all duration-300 py-3.5 px-4 xl:px-6">
+        <div class="max-w-7xl mx-auto px-2 sm:px-4 flex justify-between items-center gap-4">
+            <!-- Custom ZynGroups Luxury Crest Logo -->
+            <a href="#hero" class="flex items-center group py-1 flex-shrink-0">
+                <img src="assets/logo.svg" alt="ZYN GROUPS" class="h-9 xl:h-11 w-auto object-contain transition-transform group-hover:scale-[1.02]">
             </a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#divisions">Divisions</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+            
+            <!-- Desktop Nav Links -->
+            <div class="hidden xl:flex space-x-3.5 2xl:space-x-5 items-center text-[0.78rem] 2xl:text-sm font-medium whitespace-nowrap">
+                <a href="#hero" class="nav-link-custom hover:text-brand-gold transition-colors">Home</a>
+                <a href="#services" class="nav-link-custom hover:text-brand-gold transition-colors">Services</a>
+                <a href="#about" class="nav-link-custom hover:text-brand-gold transition-colors">Consultancy</a>
+                <a href="#products" class="nav-link-custom hover:text-brand-gold transition-colors">Builders &amp; PVC</a>
+                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="nav-link-custom text-brand-gold-soft hover:text-brand-gold transition-colors inline-flex items-center gap-1">
+                    <span>Zain Institute</span>
+                    <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                </a>
+                <a href="keyaan-chocolates.html" class="nav-link-custom text-brand-gold-soft hover:text-brand-gold transition-colors">Keyaan Chocolates</a>
+                <a href="#calculator" class="nav-link-custom text-brand-gold font-semibold hover:text-brand-gold-light transition-colors">Estimator</a>
+                <a href="#contact" class="nav-link-custom hover:text-brand-gold transition-colors">Contact</a>
             </div>
-            <div class="mobile-menu-btn">
-                <i class="fas fa-bars"></i>
+            
+            <!-- Right CTA Buttons (Clean Gap & Subtle Divider) -->
+            <div class="hidden sm:flex items-center space-x-2.5 ml-auto xl:ml-3 pl-4 border-l border-white/10 flex-shrink-0 whitespace-nowrap">
+                <a href="#calculator" class="text-[0.7rem] uppercase tracking-wider font-semibold px-3 py-2 rounded border border-brand-gold/40 text-brand-gold hover:bg-brand-gold/10 transition-all">
+                    Quick Quote
+                </a>
+                <a href="tel:+919505294735" class="btn-gold px-3.5 py-2 text-[0.7rem] uppercase tracking-wider flex items-center space-x-1.5">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                    <span>Call Now</span>
+                </a>
+            </div>
+            
+            <!-- Mobile / Tablet Menu Toggle -->
+            <button id="menu-toggle" class="xl:hidden text-white hover:text-brand-gold transition-colors p-2 flex-shrink-0" aria-label="Toggle Navigation">
+                <i data-lucide="menu" class="menu-icon w-6 h-6"></i>
+                <i data-lucide="x" class="close-icon w-6 h-6 hidden"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile / Tablet Dropdown Menu -->
+        <div id="mobile-menu" class="xl:hidden absolute top-full left-0 w-full bg-brand-charcoal/95 backdrop-blur-xl border-t border-white/10 px-6 py-6 shadow-2xl flex flex-col space-y-4">
+            <a href="#hero" class="text-base font-medium hover:text-brand-gold transition-colors">Home</a>
+            <a href="#services" class="text-base font-medium text-brand-gold font-semibold hover:text-brand-gold-light transition-colors">Our Services (All 3 Divisions)</a>
+            <a href="#about" class="text-base font-medium hover:text-brand-gold transition-colors">Consultancy &amp; Vendor Model</a>
+            <a href="#products" class="text-base font-medium hover:text-brand-gold transition-colors">Turnkey, Commercial, Interiors &amp; Inner PVC</a>
+            <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-base font-medium text-brand-gold-soft hover:text-brand-gold transition-colors flex items-center justify-between">
+                <span>Zain Institute (Official Website)</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+            <a href="keyaan-chocolates.html" class="text-base font-medium text-brand-gold-soft hover:text-brand-gold transition-colors flex items-center justify-between">
+                <span>Keyaan Chocolates (Homemade Orders)</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#calculator" class="text-base font-medium hover:text-brand-gold transition-colors">Project Price Estimator</a>
+            <a href="#gallery" class="text-base font-medium hover:text-brand-gold transition-colors">Projects &amp; Portfolio</a>
+            <a href="#contact" class="text-base font-medium hover:text-brand-gold transition-colors">Contact Us</a>
+            
+            <div class="pt-4 border-t border-white/10 flex flex-col space-y-3">
+                <a href="tel:+919505294735" class="btn-gold py-3 text-center text-sm">
+                    <i data-lucide="phone" class="w-4 h-4 inline-block mr-2"></i>
+                    Call ZynGroups: +91 95052 94735
+                </a>
+                <a href="https://wa.me/919505294735" target="_blank" class="bg-[#25D366] text-white py-3 rounded text-center text-sm font-semibold flex items-center justify-center space-x-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Chat on WhatsApp</span>
+                </a>
             </div>
         </div>
     </nav>
 
-    <!-- Main Container -->
-    <main id="main-container">
+    <!-- 2. ULTRA-LUXURY HERO SECTION WITH FLOATING LINES & TRUST STRIP -->
+    <header id="hero" class="relative min-h-screen flex items-center justify-center pt-20 pb-20 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('assets/images/hero_bg.jpg')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/65 to-black/45"></div>
         
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <canvas id="hero-canvas"></canvas>
-            <div class="hero-content">
-                <h1 class="hero-title gsap-reveal">
-                    <span class="gradient-text">ZYN</span> GROUPS
-                </h1>
-                <p class="hero-subtitle gsap-reveal">
-                    Powering Industries. Designing Experiences. Delivering Excellence.<br>
-                    <span class="tagline">A diversified enterprise in Safety, Interiors, Construction & Manufacturing</span>
+        <!-- Architectural Animated Light Lines -->
+        <div class="hero-line hero-line-1"></div>
+        <div class="hero-line hero-line-2"></div>
+        <div class="hero-line hero-line-3"></div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto flex flex-col items-center">
+            
+            <!-- Luxury Glass Brand Badge -->
+            <div class="reveal mb-6 inline-flex items-center space-x-3 px-4 py-2 rounded-full bg-brand-charcoal/85 border border-brand-gold/40 backdrop-blur-md shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+                <div class="w-6 h-6 flex-shrink-0">
+                    <img src="assets/logo-icon.svg" alt="ZYN GROUPS" class="w-full h-full object-contain">
+                </div>
+                <span class="text-xs uppercase tracking-[0.2em] text-brand-gold-light font-semibold">Turnkey Builders · Consultancy · Zain Institute · Keyaan Chocolates</span>
+            </div>
+
+            <!-- Main Headlines -->
+            <p class="reveal delay-1 font-heading text-brand-gold text-lg md:text-2xl tracking-[0.25em] mb-3 uppercase">BUILDING FUTURES.</p>
+            <h1 class="reveal delay-2 font-heading text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-bold leading-[1.1] mb-6">
+                CRAFTING <br><span class="text-gold-gradient gold-shimmer-text">EXCELLENCE.</span>
+            </h1>
+            
+            <p class="reveal delay-3 text-light-grey/90 text-base md:text-xl max-w-3xl mb-10 font-light leading-relaxed">
+                <strong class="text-white font-medium">ZYN GROUPS</strong> delivers <span class="text-brand-gold-soft">Turnkey &amp; Commercial Projects</span>, <span class="text-brand-gold-soft">Builder Interiors &amp; Inner PVC</span> through our specialized vendor consultancy network — alongside career empowerment at <span class="text-brand-gold-soft">Zain Institute</span> and handmade indulgence by <span class="text-brand-gold-soft">Keyaan Chocolates</span>.
+            </p>
+            
+            <!-- Action CTAs -->
+            <div class="reveal delay-4 flex flex-col sm:flex-row flex-wrap justify-center gap-4 w-full sm:w-auto">
+                <a href="#services" class="btn-gold px-8 py-4 text-sm uppercase tracking-wider text-center">
+                    Explore Our Services
+                </a>
+                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="btn-outline px-7 py-4 text-sm uppercase tracking-wider text-center flex items-center justify-center space-x-2">
+                    <span>Visit Zain Institute</span>
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+                <a href="keyaan-chocolates.html" class="btn-outline px-7 py-4 text-sm uppercase tracking-wider text-center flex items-center justify-center space-x-2">
+                    <span>Order Keyaan Chocolates</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Trust Highlights Grid -->
+            <div class="reveal delay-5 mt-16 w-full max-w-4xl grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-2xl md:text-3xl font-heading font-bold text-brand-gold counter-number" data-count="150" data-suffix="+">150+</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Turnkey &amp; Commercial</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-2xl md:text-3xl font-heading font-bold text-brand-gold counter-number" data-count="45" data-suffix="+">45+</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Verified Vendor Partners</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-2xl md:text-3xl font-heading font-bold text-brand-gold counter-number" data-count="1200" data-suffix="+">1,200+</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Clients &amp; Alumni</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-2xl md:text-3xl font-heading font-bold text-brand-gold counter-number" data-count="100" data-suffix="%">100%</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Consultant Governance</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. OUR SERVICES FLAGSHIP SHOWCASE (ZYNGROUPS BUILDERS, ZAIN INSTITUTE, KEYAAN CHOCOLATES) -->
+    <section id="services" class="py-24 bg-brand-charcoal border-t border-white/5 relative ambient-glow-gold">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                    <span>OUR SERVICES &amp; GROUP VENTURES</span>
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Three Flagship Services of <span class="text-gold-gradient">ZYN GROUPS.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Explore our Turnkey &amp; Commercial Construction Consultancy, career education at Zain Institute, and handmade orders from Keyaan Chocolates.
                 </p>
-                <div class="hero-btns gsap-reveal">
-                    <a href="#divisions" class="btn btn-primary">Explore Divisions</a>
-                    <a href="#contact" class="btn btn-secondary">Get Started</a>
-                </div>
             </div>
-            <div class="scroll-indicator">
-                <div class="mouse"></div>
-            </div>
-        </section>
 
-        <!-- About Section (3D Cube) -->
-        <section class="about" id="about">
-            <div class="container">
-                <div class="section-header text-center gsap-fade-up">
-                    <h2 class="section-title">The Power of <span class="gradient-text">ZYN</span></h2>
-                    <p class="section-desc">A diverse conglomerate dedicated to excellence across four major industries.</p>
-                </div>
+            <!-- 3 Core Services Interactive Cards -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
+
+                <!-- SERVICE 1: ZynGroups Builders & Constructions -->
+                <a href="#products" class="service-venture-card reveal group flex flex-col justify-between h-full cursor-pointer">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="assets/images/service_builders.jpg" alt="ZynGroups Builders and Constructions" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#121212] via-[#121212]/40 to-transparent"></div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-black/80 border border-brand-gold/40 text-[0.68rem] uppercase tracking-widest text-brand-gold font-semibold backdrop-blur-md">
+                            Division 01 · Turnkey &amp; Commercial
+                        </span>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-brand-gold transition-colors">
+                                ZynGroups Builders &amp; Constructions
+                            </h3>
+                            <p class="text-xs uppercase tracking-wider text-brand-gold-soft font-semibold mb-4">
+                                Turnkey · Commercial · Builder Interiors · Inner PVC
+                            </p>
+                            <p class="text-warm-grey text-sm leading-relaxed mb-6">
+                                Turnkey residential &amp; commercial projects, bespoke interiors &amp; designs for builders, fluted Inner PVC ceilings/walls, UPVC windows &amp; glass — backed by ZynGroups consultancy &amp; multi-vendor execution.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-brand-gold text-xs font-bold uppercase tracking-wider">
+                            <span>Explore Builders &amp; Consultancy</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- SERVICE 2: Zain Institute (Clicks directly redirect to https://www.zaininstitute.org/) -->
+                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="service-venture-card reveal delay-1 group flex flex-col justify-between h-full cursor-pointer border-brand-gold/40">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="assets/images/service_zain_institute.jpg" alt="Zain Institute Career &amp; Technical Academy" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#121212] via-[#121212]/40 to-transparent"></div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-black/80 border border-brand-gold/40 text-[0.68rem] uppercase tracking-widest text-brand-gold font-semibold backdrop-blur-md">
+                            Division 02 · Training &amp; Workforce
+                        </span>
+                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-brand-gold text-brand-black text-[0.65rem] uppercase tracking-wider font-bold flex items-center gap-1 shadow-lg">
+                            <span>Visit Site</span>
+                            <i data-lucide="external-link" class="w-3 h-3"></i>
+                        </span>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-brand-gold transition-colors">
+                                Zain Institute
+                            </h3>
+                            <p class="text-xs uppercase tracking-wider text-brand-gold-soft font-semibold mb-4">
+                                IT Academy · Industrial HSE Safety · Civil CAD &amp; BIM
+                            </p>
+                            <p class="text-warm-grey text-sm leading-relaxed mb-6">
+                                Nellore's leading job-oriented training academy on Trunk Road — empowering professionals in Full Stack IT, AutoCAD &amp; Revit BIM, Fire &amp; Safety Management, Spoken English, and corporate staffing.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-brand-gold text-xs font-bold uppercase tracking-wider">
+                            <span>Redirect to zaininstitute.org</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- SERVICE 3: Keyaan Chocolates (Clicking opens dedicated keyaan-chocolates.html page!) -->
+                <a href="keyaan-chocolates.html" class="service-venture-card reveal delay-2 group flex flex-col justify-between h-full cursor-pointer border-brand-gold/40">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="assets/images/service_keyaan_chocolates.jpg" alt="Keyaan Chocolates Handmade &amp; Homemade Confections" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#121212] via-[#121212]/40 to-transparent"></div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-black/80 border border-brand-gold/40 text-[0.68rem] uppercase tracking-widest text-brand-gold font-semibold backdrop-blur-md">
+                            Division 03 · Fresh on Order
+                        </span>
+                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-brand-gold text-brand-black text-[0.65rem] uppercase tracking-wider font-bold flex items-center gap-1 shadow-lg">
+                            <span>Order Page</span>
+                            <i data-lucide="shopping-bag" class="w-3 h-3"></i>
+                        </span>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading text-2xl md:text-3xl font-bold text-white mb-2 group-hover:text-brand-gold transition-colors">
+                                Keyaan Chocolates
+                            </h3>
+                            <p class="text-xs uppercase tracking-wider text-brand-gold-soft font-semibold mb-4">
+                                100% Handmade &amp; Homemade · Fresh Orders Only
+                            </p>
+                            <p class="text-warm-grey text-sm leading-relaxed mb-6">
+                                Freshly handmade &amp; homemade chocolates prepared exclusively on order — pure dark truffles, roasted nut pralines, wedding favors, and bespoke luxury gifting boxes. Click to explore our menu &amp; order.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-brand-gold text-xs font-bold uppercase tracking-wider">
+                            <span>Open Keyaan Chocolates Page</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1.5 transition-transform"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ABOUT & PROJECT CONSULTANCY / VENDOR MODEL SECTION ("MAKE IT NEAT") -->
+    <section id="about" class="py-24 bg-brand-black border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
                 
-                <div class="cube-container gsap-fade-up">
-                    <div class="cube">
-                        <div class="cube-face front">
-                            <i class="fas fa-globe"></i>
-                            <h3>ZYN GROUPS</h3>
-                            <p class="cube-tagline">Building Industries, Designing Futures</p>
-                        </div>
-                        <div class="cube-face right">
-                            <i class="fas fa-shield-alt"></i>
-                            <h3>Zain Health & Safety</h3>
-                        </div>
-                        <div class="cube-face left">
-                            <i class="fas fa-couch"></i>
-                            <h3>Nest Interiors</h3>
-                        </div>
-                        <div class="cube-face top">
-                            <i class="fas fa-city"></i>
-                            <h3>ZYN Construction</h3>
-                        </div>
-                        <div class="cube-face bottom">
-                            <i class="fas fa-cookie-bite"></i>
-                            <h3>ZYN Chocolates</h3>
-                        </div>
-                        <div class="cube-face back">
-                            <i class="fas fa-certificate"></i>
-                            <h3>ISO Certified</h3>
-                            <p class="cube-tagline">Trusted Global Brand</p>
+                <!-- Left: Architectural Image -->
+                <div class="reveal relative">
+                    <div class="absolute -inset-4 border-2 border-brand-gold/30 rounded-2xl pointer-events-none transform -rotate-1"></div>
+                    <div class="relative z-10 rounded-xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.9)] border border-white/10">
+                        <img src="assets/images/about_img.jpg" alt="ZYN GROUPS Project Consultancy &amp; Architecture" class="w-full h-[520px] object-cover hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-0 inset-x-0 p-6 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent">
+                            <p class="text-brand-gold font-heading text-lg font-bold">ZYN GROUPS • Project Consultancy Hub</p>
+                            <p class="text-xs text-warm-grey">Turnkey &amp; Commercial Delivery · Curated Vendor Network · Nellore</p>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Divisions Section (3D Cards) -->
-        <section class="divisions" id="divisions">
-            <div class="container">
-                <div class="section-header gsap-fade-up">
-                    <h2 class="section-title">Our <span class="gradient-text">Divisions</span></h2>
-                </div>
                 
-                <div class="cards-grid">
-                    <!-- Card 1 -->
-                    <div class="division-card card-safety gsap-fade-up">
-                        <div class="card-glass">
-                            <div class="card-icon"><img src="assets/safety.png" alt="Safety"></div>
-                            <h3>Zain Health & Safety Institution</h3>
-                            <p>Industrial safety, compliance, and professional training solutions.</p>
-                            <a href="#services" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                        <div class="card-bg-shape"></div>
+                <!-- Right: Story of Direct Execution -> Project Consultancy & Vendor Ecosystem -->
+                <div class="reveal delay-2">
+                    <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                        <span class="w-8 h-[1px] bg-brand-gold"></span>
+                        <span>OUR EVOLUTION &amp; CONSULTANCY MODEL</span>
+                    </div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold mb-6 text-white leading-tight">
+                        Once Hands-On Builders. <br><span class="text-gold-gradient">Now Your Premier Consultant.</span>
+                    </h2>
+                    <p class="text-warm-grey text-base md:text-lg mb-5 font-light leading-relaxed">
+                        Once upon a time, we executed every single civil, interior, PVC, UPVC, and glazing job directly in the field. That hands-on mastery taught us every blueprint standard, material specification, and finishing secret.
+                    </p>
+                    <p class="text-light-grey/90 text-base mb-8 font-light leading-relaxed">
+                        Today, <strong class="text-white">ZYN GROUPS acts as a trusted Project Consultancy &amp; Execution Partner</strong> — taking complete ownership of <strong class="text-brand-gold-soft">Turnkey &amp; Commercial Projects</strong> while neatly allocating, supervising, and coordinating specialized work across our verified network of civil contractors, interior studios, Inner PVC installers, UPVC &amp; glass vendors.
+                    </p>
+                    
+                    <!-- 4 Clean Highlight Cards -->
+                    <div class="grid grid-cols-2 gap-4 mb-10">
+                        <a href="#products" class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold block">
+                            <p class="text-brand-gold font-heading text-xl font-bold">Turnkey &amp; Commercial</p>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mt-1">End-to-End Consultancy</p>
+                        </a>
+                        <a href="#contact" data-select-service="Vendor Partnership / Project Allocation" class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold block">
+                            <p class="text-brand-gold font-heading text-xl font-bold">Vendor Network</p>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mt-1">Curated Project Allocation</p>
+                        </a>
+                        <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold block group">
+                            <p class="text-brand-gold font-heading text-xl font-bold flex items-center justify-between">
+                                <span>Zain Institute</span>
+                                <i data-lucide="arrow-up-right" class="w-4 h-4 opacity-80"></i>
+                            </p>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mt-1">zaininstitute.org</p>
+                        </a>
+                        <a href="keyaan-chocolates.html" class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold block group">
+                            <p class="text-brand-gold font-heading text-xl font-bold flex items-center justify-between">
+                                <span>Keyaan Chocolates</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 opacity-80"></i>
+                            </p>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mt-1">Homemade Fresh Orders</p>
+                        </a>
                     </div>
                     
-                    <!-- Card 2 -->
-                    <div class="division-card card-interiors gsap-fade-up">
-                        <div class="card-glass">
-                            <div class="card-icon"><img src="assets/interiors.png" alt="Interiors"></div>
-                            <h3>Nest Interiors</h3>
-                            <p>Luxury interior design and breathtaking space transformations.</p>
-                            <a href="#services" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                        <div class="card-bg-shape"></div>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" data-select-service="Vendor Partnership / Project Allocation" class="btn-gold px-6 py-3.5 text-xs uppercase tracking-wider flex items-center space-x-2">
+                            <span>Consult or Partner as Vendor</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="tel:+919505294735" class="btn-outline px-6 py-3.5 text-xs uppercase tracking-wider">
+                            Call +91 95052 94735
+                        </a>
                     </div>
+                </div>
+            </div>
+
+            <!-- Neat 4-Step Consultancy & Vendor Workflow With Connecting Gold Lines -->
+            <div class="pt-12 border-t border-white/10">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs uppercase tracking-[0.25em] text-brand-gold font-semibold">CONSULTANCY &amp; VENDOR WORKFLOW</span>
+                    <h3 class="font-heading text-2xl md:text-4xl font-bold text-white mt-2">
+                        One Consultant. <span class="text-gold-gradient">Seamless Vendor Delivery.</span>
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="service-step glass-card p-8 rounded-xl relative group">
+                        <span class="text-5xl font-heading font-black text-brand-gold/20 block mb-4 group-hover:text-brand-gold/40 transition-colors">01</span>
+                        <h3 class="font-heading text-xl font-bold text-white mb-3">01 — Project Brief &amp; Design</h3>
+                        <p class="text-warm-grey text-xs leading-relaxed">We consult with homeowners, builders &amp; commercial clients to finalize layouts, interiors &amp; budgets.</p>
+                    </div>
+
+                    <div class="service-step glass-card p-8 rounded-xl relative group">
+                        <span class="text-5xl font-heading font-black text-brand-gold/20 block mb-4 group-hover:text-brand-gold/40 transition-colors">02</span>
+                        <h3 class="font-heading text-xl font-bold text-white mb-3">02 — Vendor Allocation</h3>
+                        <p class="text-warm-grey text-xs leading-relaxed">ZynGroups assigns scoped works — civil, Inner PVC, UPVC, glass &amp; interiors — to vetted specialist vendors.</p>
+                    </div>
+
+                    <div class="service-step glass-card p-8 rounded-xl relative group">
+                        <span class="text-5xl font-heading font-black text-brand-gold/20 block mb-4 group-hover:text-brand-gold/40 transition-colors">03</span>
+                        <h3 class="font-heading text-xl font-bold text-white mb-3">03 — Quality Supervision</h3>
+                        <p class="text-warm-grey text-xs leading-relaxed">Our engineering team audits vendor milestones, material grades, and architectural tolerances on-site.</p>
+                    </div>
+
+                    <div class="service-step glass-card p-8 rounded-xl relative group">
+                        <span class="text-5xl font-heading font-black text-brand-gold/20 block mb-4 group-hover:text-brand-gold/40 transition-colors">04</span>
+                        <h3 class="font-heading text-xl font-bold text-white mb-3">04 — Turnkey Handover</h3>
+                        <p class="text-warm-grey text-xs leading-relaxed">Single-point accountability delivering finished Turnkey &amp; Commercial properties cleanly on schedule.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BUILDERS, COMMERCIAL, INTERIORS & INNER PVC SHOWCASE (8 CARDS) -->
+    <section id="products" class="py-24 bg-brand-charcoal border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 mb-16 text-center">
+            <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                <span class="w-8 h-[1px] bg-brand-gold"></span>
+                <span>BUILDERS · INTERIORS · INNER PVC · GLAZING</span>
+                <span class="w-8 h-[1px] bg-brand-gold"></span>
+            </div>
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                Construction &amp; Interior <span class="text-gold-gradient">Capabilities.</span>
+            </h2>
+            <p class="text-warm-grey text-base max-w-2xl mx-auto font-light">
+                Comprehensive solutions managed by ZynGroups Consultancy — from full Turnkey &amp; Commercial buildings to Builder Interiors, Inner PVC, and Glass elevations.
+            </p>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- 1. Turnkey Residential Projects -->
+            <div class="product-card reveal h-96 group">
+                <img src="assets/images/service_builders.jpg" alt="Turnkey Residential Projects" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">End-to-End Delivery</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Turnkey Projects</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Complete villa &amp; residential builds from architectural plan to key handover.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Project</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 2. Commercial Projects -->
+            <div class="product-card reveal delay-1 h-96 group">
+                <img src="assets/images/commercial_turnkey.jpg" alt="Commercial Projects" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Complexes &amp; Offices</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Commercial Projects</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Showrooms, corporate offices, retail spaces &amp; structural facade execution.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Project</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3. Interiors & Designs for Builders -->
+            <div class="product-card reveal delay-2 h-96 group">
+                <img src="assets/images/builder_interiors.jpg" alt="Interiors and Designs for Builders" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Builder Design Studio</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Interiors &amp; Designs</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Bespoke interior concepts, modular layouts &amp; model flat designs for builders.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Interiors</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 4. Inner PVC & Ceilings -->
+            <div class="product-card reveal delay-3 h-96 group">
+                <img src="assets/images/inner_pvc.jpg" alt="Inner PVC Wall Paneling and Ceilings" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Wall Panels &amp; Ceilings</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Inner PVC &amp; Louvers</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Fluted inner PVC wall panels, false ceilings, waterproof doors &amp; partitions.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Inner PVC</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 5. UPVC Windows & Doors -->
+            <div class="product-card reveal h-96 group">
+                <img src="assets/images/product_casement_windows.jpg" alt="UPVC Windows and Doors" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Acoustic &amp; Thermal</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">UPVC Windows &amp; Doors</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Multi-chamber sliding &amp; casement UPVC systems with steel reinforcement.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate UPVC</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 6. Frameless Glass Balcony -->
+            <div class="product-card reveal delay-1 h-96 group">
+                <img src="assets/images/product_glass_balcony.jpg" alt="Glass Balcony Railings" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Toughened Safety Glass</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Glass Balconies</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Minimalist 12mm toughened glass railings &amp; balcony balustrades.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Glass</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 7. Aluminium & Curtain Walls -->
+            <div class="product-card reveal delay-2 h-96 group">
+                <img src="assets/images/product_sliding_windows.jpg" alt="Aluminium Facades and Partitions" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Structural Glazing</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Aluminium &amp; Glass</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">Slimline aluminium elevations, ACP cladding &amp; corporate glass doors.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Works</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- 8. Louver Cladding & Mesh Systems -->
+            <div class="product-card reveal delay-3 h-96 group">
+                <img src="assets/images/product_mesh_doors.jpg" alt="Architectural Cladding and Mesh Systems" class="w-full h-full object-cover">
+                <div class="absolute bottom-0 inset-x-0 p-6 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                    <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Elevation &amp; Utility</span>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Cladding &amp; Mesh</h3>
+                    <p class="text-warm-grey text-xs mb-4 line-clamp-2 leading-relaxed">WPC exterior louvers, HPL facade panels &amp; SS304 mosquito mesh doors.</p>
+                    <a href="#calculator" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                        <span>Estimate Works</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FEATURED PRODUCT EXPERIENCE (HIGH CLARITY PARALLAX SECTION) -->
+    <section class="parallax-bg py-36 relative overflow-hidden" style="background-image: url('assets/images/parallax_featured.jpg');">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-black/80 via-black/35 to-brand-black/90"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-black/20 to-black/70"></div>
+        
+        <div class="relative z-10 max-w-6xl mx-auto px-6 text-center">
+            <span class="text-xs uppercase tracking-[0.3em] text-brand-gold-light font-bold mb-3 inline-block px-4 py-1.5 rounded-full bg-black/60 border border-brand-gold/40 backdrop-blur-md shadow-lg">ZYN GROUPS CONSULTANCY &amp; ARCHITECTURE</span>
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-white mb-2 leading-tight drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]">Built to Last.</h2>
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-brand-gold mb-12 leading-tight drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]">Designed to Impress.</h2>
+            
+            <!-- 6 Feature Icons Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-12">
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="building" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Turnkey Projects</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="briefcase" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Commercial Builds</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="sofa" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Builder Interiors</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="layers" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Inner PVC Works</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="users" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Vendor Network</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center bg-brand-black/75 hover:bg-brand-black/90 border border-white/15">
+                    <i data-lucide="shield-check" class="text-brand-gold w-8 h-8 mx-auto mb-3"></i>
+                    <h4 class="text-white text-xs font-semibold uppercase tracking-wider">Quality Audits</h4>
+                </div>
+            </div>
+
+            <a href="#calculator" class="btn-gold px-9 py-4 text-sm uppercase tracking-wider shadow-2xl">
+                Request a Construction Quote
+            </a>
+        </div>
+    </section>
+
+    <!-- 7. INTERACTIVE LIVE PRICE ESTIMATOR -->
+    <section id="calculator" class="py-24 bg-brand-charcoal border-y border-white/5 relative ambient-glow-gold">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <i data-lucide="calculator" class="w-4 h-4"></i>
+                    <span>INSTANT PROJECT ESTIMATOR</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Plan Your Project Budget <span class="text-gold-gradient">Instantly.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Calculate instant project ranges for Turnkey Villas, Commercial Complexes, Builder Interiors, Inner PVC, or UPVC &amp; Glass installations.
+                </p>
+            </div>
+
+            <!-- Estimator Card -->
+            <div class="max-w-4xl mx-auto glass-card p-8 md:p-12 rounded-2xl border border-brand-gold/30 shadow-[0_20px_60px_rgba(0,0,0,0.8)]">
+                <div class="grid md:grid-cols-2 gap-8 mb-10">
                     
-                    <!-- Card 3 -->
-                    <div class="division-card card-construction gsap-fade-up">
-                        <div class="card-glass">
-                            <div class="card-icon"><img src="assets/construction.png" alt="Construction"></div>
-                            <h3>ZYN Construction</h3>
-                            <p>Premium infrastructure, residential & commercial development.</p>
-                            <a href="#services" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    <!-- Left: Options Controls -->
+                    <div class="space-y-6">
+                        <div>
+                            <label for="calc-product" class="block text-sm font-semibold text-white mb-2">1. Select Construction / Interior Scope</label>
+                            <select id="calc-product" class="form-select text-sm font-medium">
+                                <option value="turnkey-construction">Turnkey Residential Project (ZynGroups)</option>
+                                <option value="commercial-builders">Commercial Project &amp; Elevation</option>
+                                <option value="interiors-design">Interiors &amp; Designs for Builders</option>
+                                <option value="inner-pvc">Inner PVC Wall Paneling &amp; Ceilings</option>
+                                <option value="upvc-windows">UPVC Windows &amp; Doors</option>
+                                <option value="glass-balcony">Frameless Glass Balcony Railing</option>
+                                <option value="aluminium-works">Aluminium &amp; Mesh Systems</option>
+                            </select>
                         </div>
-                        <div class="card-bg-shape"></div>
-                    </div>
-                    
-                    <!-- Card 4 -->
-                    <div class="division-card card-chocolates gsap-fade-up">
-                        <div class="card-glass">
-                            <div class="card-icon"><img src="assets/chocolates.png" alt="Chocolates"></div>
-                            <h3>ZYN Chocolates Manufacturing</h3>
-                            <p>Premium chocolate manufacturing and exquisite branding.</p>
-                            <a href="#services" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                        <div class="card-bg-shape"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Services Section -->
-        <section class="services" id="services">
-            <div class="container">
-                <div class="section-header text-center gsap-fade-up">
-                    <h2 class="section-title">Core <span class="gradient-text">Expertise</span></h2>
-                </div>
-                
-                <div class="services-accordion gsap-fade-up">
-                    <div class="accordion-item active">
-                        <div class="accordion-header">
-                            <h3><i class="fas fa-hard-hat text-blue"></i> Safety Audits & Training</h3>
-                            <span class="icon"><i class="fas fa-plus"></i></span>
+                        <div>
+                            <label for="calc-glass" class="block text-sm font-semibold text-white mb-2">2. Select Finish / Execution Tier</label>
+                            <select id="calc-glass" class="form-select text-sm font-medium">
+                                <option value="clear-toughened">Standard Architectural / Grade-A Spec</option>
+                                <option value="acoustic-double">Premium Acoustic DGU / Luxury Builder Finish</option>
+                                <option value="solar-lowe">Solar Control Low-E / Fluted Designer PVC</option>
+                                <option value="frosted-privacy">Custom Consultant Turnkey Specification</option>
+                            </select>
                         </div>
-                        <div class="accordion-content">
-                            <p>Comprehensive industrial safety audits, risk assessments, and certified training programs designed to keep your workforce secure.</p>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <div class="accordion-header">
-                            <h3><i class="fas fa-paint-roller text-gold"></i> Premium Space Design</h3>
-                            <span class="icon"><i class="fas fa-plus"></i></span>
-                        </div>
-                        <div class="accordion-content">
-                            <p>Bespoke interior design services mapping from conceptual 3D renders to final execution for luxury homes and corporate offices.</p>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <div class="accordion-header">
-                            <h3><i class="fas fa-hammer text-orange"></i> Turnkey Construction</h3>
-                            <span class="icon"><i class="fas fa-plus"></i></span>
-                        </div>
-                        <div class="accordion-content">
-                            <p>End-to-end construction services managing infrastructure projects from ground-breaking to final handover with zero compromises on quality.</p>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <div class="accordion-header">
-                            <h3><i class="fas fa-gift text-brown"></i> Artisanal Confectionery</h3>
-                            <span class="icon"><i class="fas fa-plus"></i></span>
-                        </div>
-                        <div class="accordion-content">
-                            <p>Crafting luxurious, premium chocolate blends for corporate gifting, retail branding, and exclusive events.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Projects / Portfolio -->
-        <section class="projects" id="projects">
-            <div class="container">
-                <div class="section-header gsap-fade-up">
-                    <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
-                    <div class="project-filters">
-                        <button class="filter-btn active" data-filter="all">All</button>
-                        <button class="filter-btn" data-filter="interiors">Interiors</button>
-                        <button class="filter-btn" data-filter="construction">Construction</button>
-                        <button class="filter-btn" data-filter="manufacturing">Manufacturing</button>
-                    </div>
-                </div>
-                
-                <div class="masonry-grid gsap-fade-up">
-                    <div class="portfolio-item interiors">
-                        <img src="assets/interiors.png" alt="Luxury Living Room" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Aura Penthouse</h3>
-                            <p>Nest Interiors</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-item construction">
-                        <img src="assets/construction.png" alt="Commercial Building" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Skyline Tower</h3>
-                            <p>ZYN Construction</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-item manufacturing">
-                        <img src="assets/chocolates.png" alt="Premium Chocolates" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Gold Series Collection</h3>
-                            <p>ZYN Chocolates Manufacturing</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-item interiors">
-                        <img src="assets/interiors.png" alt="Corporate Office" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Nexus Tech HQ</h3>
-                            <p>Nest Interiors</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-item construction">
-                        <img src="assets/construction.png" alt="Infrastructure" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Grand Bridge Project</h3>
-                            <p>ZYN Construction</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-item interiors">
-                        <img src="assets/safety.png" alt="Safety Audit" loading="lazy">
-                        <div class="portfolio-overlay">
-                            <h3>Global Safety Compliance</h3>
-                            <p>Zain Health & Safety Institution</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Why Choose Us (Counters) -->
-        <section class="stats">
-            <div class="container">
-                <div class="stats-grid">
-                    <div class="stat-item gsap-fade-up">
-                        <div class="stat-icon"><i class="fas fa-users"></i></div>
-                        <h2 class="counter" data-target="1500">0</h2>
-                        <p>Happy Clients</p>
-                    </div>
-                    <div class="stat-item gsap-fade-up">
-                        <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
-                        <h2 class="counter" data-target="350">0</h2>
-                        <p>Projects Completed</p>
-                    </div>
-                    <div class="stat-item gsap-fade-up">
-                        <div class="stat-icon"><i class="fas fa-award"></i></div>
-                        <h2 class="counter" data-target="25">0</h2>
-                        <p>Years of Excellence</p>
-                    </div>
-                    <div class="stat-item gsap-fade-up">
-                        <div class="stat-icon"><i class="fas fa-globe"></i></div>
-                        <h2 class="counter" data-target="4">0</h2>
-                        <p>Global Divisions</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials -->
-        <section class="testimonials">
-            <div class="container">
-                <div class="section-header text-center gsap-fade-up">
-                    <h2 class="section-title">Client <span class="gradient-text">Voices</span></h2>
-                </div>
-                
-                <div class="testimonial-carousel gsap-fade-up">
-                    <div class="testimonial-track">
-                        <div class="testimonial-card">
-                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                            <p class="testimonial-text">"Nest Interiors completely transformed our office space. The attention to detail and modern aesthetic was exactly what we needed."</p>
-                            <div class="client-info">
-                                <h4>Sarah Jenkins</h4>
-                                <span>CEO, TechFlow</span>
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="calc-area" class="text-sm font-semibold text-white">3. Approximate Area (Sq.Ft)</label>
+                                <span id="calc-area-value" class="text-brand-gold font-bold text-base">120 sq.ft</span>
                             </div>
-                        </div>
-                        <div class="testimonial-card">
-                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                            <p class="testimonial-text">"ZYN Construction delivered our new warehouse ahead of schedule. Their professionalism is unmatched in the industry."</p>
-                            <div class="client-info">
-                                <h4>Mark Roberts</h4>
-                                <span>Logistics Director</span>
-                            </div>
-                        </div>
-                        <div class="testimonial-card">
-                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                            <p class="testimonial-text">"The premium corporate gifting from ZYN Chocolates Manufacturing left a lasting impression on our VIP clients. Exquisite taste and packaging."</p>
-                            <div class="client-info">
-                                <h4>Elena M.</h4>
-                                <span>Event Coordinator</span>
+                            <input type="range" id="calc-area" min="30" max="1500" step="10" value="120" class="custom-range-slider">
+                            <div class="flex justify-between text-[0.7rem] text-warm-grey mt-2">
+                                <span>Room / PVC (30 sq.ft)</span>
+                                <span>Interior (200 sq.ft)</span>
+                                <span>Turnkey / Plot (1500 sq.ft)</span>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section class="contact" id="contact">
-            <div class="container">
-                <div class="contact-wrapper">
-                    <div class="contact-info gsap-fade-up">
-                        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
-                        <p>Ready to start your next project? Reach out to our specialized divisions today.</p>
+                    <!-- Right: Live Result Display -->
+                    <div class="bg-brand-black/80 rounded-xl p-8 border border-brand-gold/30 flex flex-col justify-between text-center relative overflow-hidden">
+                        <div class="absolute -right-8 -top-8 w-28 h-28 bg-brand-gold/10 rounded-full blur-2xl pointer-events-none"></div>
                         
-                        <div class="info-items">
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-                                <div>
-                                    <h4>Headquarters</h4>
-                                    <p>Shanthi Complex, Gandhi Bomma, Nellore, 524001</p>
-                                </div>
+                        <div>
+                            <span class="text-xs uppercase tracking-widest text-brand-gold-soft font-semibold">Estimated Price Range</span>
+                            <div class="my-4">
+                                <span id="calc-price-min" class="font-heading text-3xl sm:text-4xl font-bold text-white">₹2,22,000</span>
+                                <span class="text-warm-grey text-xl font-light mx-1">-</span>
+                                <span id="calc-price-max" class="font-heading text-3xl sm:text-4xl font-bold text-brand-gold">₹3,18,000</span>
                             </div>
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
-                                <div>
-                                    <h4>Email Us</h4>
-                                    <p>contact@zyngroups.com</p>
-                                </div>
-                            </div>
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
-                                <div>
-                                    <h4>Call Us</h4>
-                                    <p>+1 (555) 123-4567</p>
-                                </div>
-                            </div>
+                            <p class="text-xs text-warm-grey leading-relaxed">
+                                *Consultancy estimate including design planning, materials &amp; vetted vendor execution across Nellore.
+                            </p>
                         </div>
-                    </div>
-                    
-                    <div class="contact-form-container glass-panel gsap-fade-up">
-                        <form id="contactForm" action="contact.php" method="POST">
-                            <div class="form-group">
-                                <input type="text" name="name" id="name" placeholder=" " required>
-                                <label for="name">Your Name</label>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" name="email" id="email" placeholder=" " required>
-                                <label for="email">Your Email</label>
-                            </div>
-                            <div class="form-group">
-                                <select name="division" id="division" required>
-                                    <option value="" disabled selected>Select Division</option>
-                                    <option value="Safety">Zain Health & Safety Institution</option>
-                                    <option value="Interiors">Nest Interiors</option>
-                                    <option value="Construction">ZYN Construction</option>
-                                    <option value="Chocolates">ZYN Chocolates Manufacturing</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <textarea name="message" id="message" rows="4" placeholder=" " required></textarea>
-                                <label for="message">Your Message</label>
-                            </div>
-                            <button type="submit" class="btn btn-primary w-100" id="whatsapp-btn">Send via WhatsApp <i class="fab fa-whatsapp"></i></button>
-                            <div id="form-status" class="form-status"></div>
-                        </form>
+
+                        <div class="pt-6 mt-6 border-t border-white/10 space-y-3">
+                            <a id="calc-whatsapp-btn" href="#" target="_blank" class="w-full py-3.5 bg-[#25D366] hover:bg-[#128C7E] text-white font-semibold rounded-lg transition-all flex items-center justify-center space-x-2 text-sm shadow-lg">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>Get Official Quote on WhatsApp</span>
+                            </a>
+                            <a href="tel:+919505294735" class="text-xs text-warm-grey hover:text-brand-gold transition-colors block">
+                                Or call ZynGroups directly: <strong class="text-white">+91 95052 94735</strong>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Footer -->
-        <footer>
-            <div class="container">
-                <div class="footer-grid">
-                    <div class="footer-brand">
-                        <span class="logo-text">ZYN</span><span class="logo-groups">GROUPS</span>
-                        <p>Powering Industries. Designing Experiences. Delivering Excellence.</p>
-                        <p class="footer-location" style="margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted);"><i class="fas fa-map-marker-alt" style="color: var(--primary-blue); margin-right: 5px;"></i> Shanthi Complex, Gandhi Bomma, Nellore, 524001</p>
-                        <div class="social-links">
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fab fa-instagram"></i></a>
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <!-- 8. MATERIAL & FINISH CUSTOMIZER STUDIO -->
+    <section id="customizer" class="py-24 bg-brand-black border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left: Interactive Controls -->
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                        <i data-lucide="palette" class="w-4 h-4"></i>
+                        <span>INTERIOR, PVC &amp; PROFILE STUDIO</span>
+                    </div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-6">
+                        Curate Your Custom <br><span class="text-gold-gradient">Interior &amp; Profile Finishes.</span>
+                    </h2>
+                    <p class="text-warm-grey text-base mb-8 font-light leading-relaxed">
+                        Choose signature finishes across Inner PVC wall paneling, designer ceilings, builder interiors, UPVC profiles, and commercial facades — sourced and audited by our consultancy team.
+                    </p>
+
+                    <!-- Swatches Grid -->
+                    <div class="space-y-4 mb-8">
+                        <p class="text-xs uppercase tracking-wider text-white font-semibold">Select Material Finish:</p>
+                        <div class="flex flex-wrap gap-3">
+                            <button class="material-swatch active flex items-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-charcoal border border-white/10" data-finish="jet-black">
+                                <span class="w-4 h-4 rounded-full bg-[#1A1A1A] border border-white/20"></span>
+                                <span class="text-xs font-medium text-white">Jet Matte Black</span>
+                            </button>
+                            <button class="material-swatch flex items-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-charcoal border border-white/10" data-finish="golden-oak">
+                                <span class="w-4 h-4 rounded-full bg-[#8B5A2B] border border-white/20"></span>
+                                <span class="text-xs font-medium text-white">Golden Oak PVC / Wood</span>
+                            </button>
+                            <button class="material-swatch flex items-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-charcoal border border-white/10" data-finish="anthracite-grey">
+                                <span class="w-4 h-4 rounded-full bg-[#3D4246] border border-white/20"></span>
+                                <span class="text-xs font-medium text-white">Anthracite Grey</span>
+                            </button>
+                            <button class="material-swatch flex items-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-charcoal border border-white/10" data-finish="champagne-gold">
+                                <span class="w-4 h-4 rounded-full bg-[#D4AF37] border border-white/20"></span>
+                                <span class="text-xs font-medium text-white">Champagne Gold</span>
+                            </button>
+                            <button class="material-swatch flex items-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-charcoal border border-white/10" data-finish="pure-white">
+                                <span class="w-4 h-4 rounded-full bg-[#FAFAFA] border border-white/20"></span>
+                                <span class="text-xs font-medium text-white">Arctic White</span>
+                            </button>
                         </div>
                     </div>
-                    
-                    <div class="footer-links">
-                        <h4>Divisions</h4>
-                        <ul>
-                            <li><a href="#">Health & Safety</a></li>
-                            <li><a href="#">Nest Interiors</a></li>
-                            <li><a href="#">ZYN Construction</a></li>
-                            <li><a href="#">ZYN Chocolates Manufacturing</a></li>
-                        </ul>
+
+                    <!-- Finish Description Card -->
+                    <div class="glass-card p-6 rounded-xl border-l-2 border-l-brand-gold">
+                        <h4 id="customizer-finish-name" class="text-lg font-heading font-bold text-brand-gold mb-1">Jet Matte Black</h4>
+                        <p id="customizer-finish-desc" class="text-xs text-warm-grey leading-relaxed">
+                            Ultra-modern architectural finish with scratch-resistant powder coating. Ideal for contemporary luxury villas and builder interiors.
+                        </p>
                     </div>
-                    
-                    <div class="footer-links">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="#about">About Us</a></li>
-                            <li><a href="#projects">Portfolio</a></li>
-                            <li><a href="#services">Careers</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                        </ul>
+                </div>
+
+                <!-- Right: Visual Preview Image -->
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.8)] border border-brand-gold/30 h-[480px]">
+                        <img id="customizer-preview-img" src="assets/images/finish_black.jpg" alt="Material Finish Preview" class="w-full h-full object-cover transition-opacity duration-300">
+                    </div>
+                    <div class="absolute top-4 right-4 glass-card px-4 py-2 rounded-full text-xs font-semibold text-brand-gold">
+                        ✨ Live Texture Preview
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. WHY CHOOSE ZYN GROUPS (6 LUXURY CARDS) -->
+    <section id="why-choose" class="py-24 bg-brand-charcoal border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Why <span class="text-gold-gradient">ZYN GROUPS?</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Trusted project consultancy for builders and businesses, career education, and handmade artisan treats.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="compass" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Consultancy &amp; Vendor Network</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">We source projects, design specifications, and allocate works to specialized vetted vendors with strict quality control.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Turnkey &amp; Commercial Mastery</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">From residential luxury villas to large-scale commercial complexes, builder interiors, and Inner PVC systems.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Zain Institute Academy</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">Industry-aligned IT, HSE Safety &amp; Civil CAD courses at <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-brand-gold underline hover:text-brand-gold-light">zaininstitute.org</a>.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="gift" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Keyaan Homemade Chocolates</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">100% handmade &amp; homemade chocolates crafted fresh strictly for orders via <a href="keyaan-chocolates.html" class="text-brand-gold underline hover:text-brand-gold-light">Keyaan Chocolates</a>.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Inner PVC &amp; Glazing Standards</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">Moisture-resistant fluted PVC ceilings, interior wall louvers, multi-chamber UPVC &amp; toughened glass.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl">
+                    <div class="w-12 h-12 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold mb-6">
+                        <i data-lucide="heart" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-white mb-3">Single-Point Accountability</h3>
+                    <p class="text-warm-grey text-sm leading-relaxed">Transparent pricing, timeline milestones, and reliable support across Nellore from Trunk Road.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. PROJECT & VENTURE GALLERY WITH MASONRY & LIGHTBOX -->
+    <section id="gallery" class="py-24 bg-brand-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <i data-lucide="camera" class="w-4 h-4"></i>
+                    <span>OUR WORK &amp; VENTURES</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Spaces, Interiors &amp; <span class="text-gold-gradient">Creations.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Browse Turnkey &amp; Commercial builds, Builder Interiors, Inner PVC works, Zain Institute labs, and Keyaan Handmade Chocolates.
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2 mb-12">
+                <button class="gallery-filter-btn active text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full border border-brand-gold/40" data-filter="all">All Divisions</button>
+                <button class="gallery-filter-btn text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full border border-white/10 text-warm-grey" data-filter="builders">Turnkey &amp; Commercial</button>
+                <button class="gallery-filter-btn text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full border border-white/10 text-warm-grey" data-filter="interiors">Interiors &amp; Inner PVC</button>
+                <button class="gallery-filter-btn text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full border border-white/10 text-warm-grey" data-filter="institute">Zain Institute</button>
+                <button class="gallery-filter-btn text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full border border-white/10 text-warm-grey" data-filter="chocolates">Keyaan Chocolates</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item group cursor-pointer" data-category="builders">
+                    <img src="assets/images/service_builders.jpg" alt="ZynGroups Turnkey Villa &amp; Commercial Complex" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Turnkey &amp; Commercial</span>
+                            <h4 class="font-heading text-lg font-bold text-white">Luxury Turnkey Villa &amp; Tower</h4>
+                            <p class="text-xs text-warm-grey mt-1">Click to expand</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer" data-category="interiors">
+                    <img src="assets/images/builder_interiors.jpg" alt="Builder Interiors and Architectural Designs" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Builder Interiors</span>
+                            <h4 class="font-heading text-lg font-bold text-white">Turnkey Living &amp; Staircase Design</h4>
+                            <p class="text-xs text-warm-grey mt-1">Click to expand</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer" data-category="institute">
+                    <img src="assets/images/service_zain_institute.jpg" alt="Zain Institute Technical Training Lab" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Zain Institute · Trunk Road</span>
+                            <h4 class="font-heading text-lg font-bold text-white mb-3">IT, CAD &amp; HSE Safety Studio</h4>
+                            <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="inline-flex items-center space-x-1.5 px-4 py-1.5 rounded-full bg-brand-gold text-brand-black text-xs font-bold hover:bg-brand-gold-light transition-colors">
+                                <span>Visit zaininstitute.org</span>
+                                <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer" data-category="interiors">
+                    <img src="assets/images/inner_pvc.jpg" alt="Inner PVC Wall Paneling and Ceiling" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Inner PVC &amp; Ceilings</span>
+                            <h4 class="font-heading text-lg font-bold text-white">Fluted PVC Wall &amp; Ceiling Finish</h4>
+                            <p class="text-xs text-warm-grey mt-1">Click to expand</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer" data-category="chocolates">
+                    <img src="assets/images/service_keyaan_chocolates.jpg" alt="Keyaan Handmade and Homemade Chocolates" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Keyaan Chocolates</span>
+                            <h4 class="font-heading text-lg font-bold text-white mb-3">Handmade &amp; Homemade Truffles</h4>
+                            <a href="keyaan-chocolates.html" onclick="event.stopPropagation()" class="inline-flex items-center space-x-1.5 px-4 py-1.5 rounded-full bg-brand-gold text-brand-black text-xs font-bold hover:bg-brand-gold-light transition-colors">
+                                <span>Order Chocolates</span>
+                                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer" data-category="builders">
+                    <img src="assets/images/commercial_turnkey.jpg" alt="Commercial Building Facade" class="w-full">
+                    <div class="absolute inset-0 bg-brand-black/75 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-[0.65rem] uppercase tracking-widest text-brand-gold font-semibold">Commercial Project</span>
+                            <h4 class="font-heading text-lg font-bold text-white">Boutique Commercial Elevation</h4>
+                            <p class="text-xs text-warm-grey mt-1">Click to expand</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULLSCREEN LIGHTBOX -->
+    <div id="lightbox" class="hidden" role="dialog" aria-modal="true">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white hover:text-brand-gold text-3xl font-bold transition-colors z-10" aria-label="Close Lightbox">&times;</button>
+        <button id="lightbox-prev" class="lightbox-btn" aria-label="Previous Image">&#10094;</button>
+        <img id="lightbox-img" src="" alt="Expanded View" class="max-w-[90vw] max-h-[85vh] object-contain">
+        <button id="lightbox-next" class="lightbox-btn" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- 11. BEFORE / AFTER INTERACTIVE COMPARISON SECTION -->
+    <section id="before-after" class="py-24 bg-brand-charcoal border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+                <span>TURNKEY TRANSFORMATION &amp; ACOUSTIC IMPACT</span>
+            </div>
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-2">Small Details.</h2>
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-brand-gold mb-6">A Big Difference.</h2>
+            <p class="text-warm-grey text-base max-w-xl mx-auto mb-10 font-light">
+                Drag the interactive slider to see how ZynGroups Turnkey execution, Inner PVC, Builder Interiors, and UPVC/Glass elevate architectural spaces.
+            </p>
+            
+            <!-- Comparison Container -->
+            <div class="relative w-full max-w-4xl mx-auto aspect-[16/9] overflow-hidden rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.8)]" id="ba-container">
+                <img id="ba-after" src="assets/images/after_img.jpg" alt="After ZynGroups Turnkey Renovation" class="absolute inset-0 w-full h-full object-cover">
+                
+                <div id="ba-before-wrapper" class="absolute inset-0 w-1/2 h-full overflow-hidden">
+                    <img id="ba-before" src="assets/images/before_img.jpg" alt="Before Renovation" class="absolute inset-0 w-[896px] max-w-none h-full object-cover" style="width: 100vw; max-width: 896px;">
+                </div>
+                
+                <div id="ba-slider" class="absolute top-0 bottom-0 left-1/2 w-[2px] bg-brand-gold transform -translate-x-1/2 flex items-center justify-center z-10 shadow-[0_0_15px_rgba(0,0,0,0.8)]">
+                    <div class="w-11 h-11 bg-brand-black border-2 border-brand-gold rounded-full flex items-center justify-center shadow-2xl">
+                        <i data-lucide="chevrons-left-right" class="text-brand-gold w-5 h-5"></i>
                     </div>
                 </div>
                 
-                <div class="footer-bottom">
-                    <p>&copy; 2026 ZYN Groups. All Rights Reserved.</p>
-                    <div class="legal-links">
-                        <a href="#">Privacy Policy</a>
-                        <a href="#">Terms of Service</a>
+                <div class="absolute top-4 left-4 bg-brand-black/80 backdrop-blur-md px-4 py-1.5 rounded-full text-white text-xs font-bold tracking-wider pointer-events-none border border-white/10">
+                    BEFORE (Outdated Space)
+                </div>
+                <div class="absolute top-4 right-4 bg-brand-gold text-brand-black px-4 py-1.5 rounded-full text-xs font-bold tracking-wider pointer-events-none shadow-lg">
+                    AFTER (ZynGroups Turnkey Build)
+                </div>
+
+                <div class="absolute bottom-4 left-4 right-4 flex justify-between items-center pointer-events-none">
+                    <div class="glass-card px-4 py-2 rounded-lg text-xs font-semibold text-white">
+                        🔊 Sound: <span id="ba-noise-gauge" class="text-brand-gold font-bold">56 dB Noise</span>
+                    </div>
+                    <div class="glass-card px-4 py-2 rounded-lg text-xs font-semibold text-white">
+                        🌡️ Comfort: <span id="ba-temp-gauge" class="text-brand-gold-soft font-bold">31°C Temp</span>
                     </div>
                 </div>
             </div>
-        </footer>
+        </div>
+    </section>
 
-    </main>
+    <!-- 12. 6-STEP PROCESS TIMELINE -->
+    <section id="process" class="py-24 bg-brand-black border-t border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <i data-lucide="check-circle" class="w-4 h-4"></i>
+                    <span>HOW OUR CONSULTANCY WORKS</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Simple. Transparent. <span class="text-gold-gradient">Accountable.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    From client briefing and builder interior design to vendor allocation and final turnkey delivery.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div class="process-step">
+                    <div class="process-step-circle">1</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Consult</h4>
+                    <p class="text-warm-grey text-xs">Scope &amp; goals</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-circle">2</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Design Plan</h4>
+                    <p class="text-warm-grey text-xs">Interiors &amp; BOQ</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-circle">3</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Vendor Match</h4>
+                    <p class="text-warm-grey text-xs">Allocate specialists</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-circle">4</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Material Audit</h4>
+                    <p class="text-warm-grey text-xs">PVC, UPVC &amp; Civil</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-circle">5</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Execution</h4>
+                    <p class="text-warm-grey text-xs">Monitored rollout</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-circle">6</div>
+                    <h4 class="text-white font-heading font-bold text-sm mb-1">Handover</h4>
+                    <p class="text-warm-grey text-xs">Turnkey completion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. CLIENT TESTIMONIALS CAROUSEL -->
+    <section id="testimonials" class="py-24 bg-brand-charcoal border-t border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <span>CLIENT &amp; BUILDER EXPERIENCES</span>
+                    </div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-white">
+                        Trusted for Excellence Across <span class="text-gold-gradient">Nellore.</span>
+                    </h2>
+                </div>
+                
+                <div class="flex items-center space-x-3 mt-6 md:mt-0">
+                    <button id="test-prev" class="w-11 h-11 rounded-full border border-brand-gold/40 text-brand-gold hover:bg-brand-gold hover:text-brand-black flex items-center justify-center transition-all" aria-label="Previous Testimonial">
+                        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                    </button>
+                    <button id="test-next" class="w-11 h-11 rounded-full border border-brand-gold/40 text-brand-gold hover:bg-brand-gold hover:text-brand-black flex items-center justify-center transition-all" aria-label="Next Testimonial">
+                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="overflow-hidden">
+                <div id="testimonial-track">
+                    
+                    <div class="testimonial-card">
+                        <div class="glass-card p-8 rounded-2xl h-full flex flex-col justify-between">
+                            <div>
+                                <div class="flex space-x-1 text-brand-gold mb-4">
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <p class="text-light-grey text-sm italic leading-relaxed mb-6">
+                                    "ZynGroups took complete consultancy ownership of our turnkey apartment project — coordinating builder interiors, Inner PVC ceilings, and UPVC vendors seamlessly."
+                                </p>
+                            </div>
+                            <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-white text-base">Rajesh Kumar</p>
+                                    <p class="text-xs text-warm-grey">Turnkey &amp; Builder Interiors</p>
+                                </div>
+                                <span class="text-[0.65rem] bg-brand-gold/10 text-brand-gold px-2.5 py-1 rounded border border-brand-gold/20">Verified 5★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="glass-card p-8 rounded-2xl h-full flex flex-col justify-between">
+                            <div>
+                                <div class="flex space-x-1 text-brand-gold mb-4">
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <p class="text-light-grey text-sm italic leading-relaxed mb-6">
+                                    "The Civil CAD and HSE Safety academy at Zain Institute gave me real practical skills and placement confidence right here in Nellore."
+                                </p>
+                            </div>
+                            <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-white text-base">Imran Shaik</p>
+                                    <p class="text-xs text-warm-grey">Zain Institute Alumni</p>
+                                </div>
+                                <span class="text-[0.65rem] bg-brand-gold/10 text-brand-gold px-2.5 py-1 rounded border border-brand-gold/20">Verified 5★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="glass-card p-8 rounded-2xl h-full flex flex-col justify-between">
+                            <div>
+                                <div class="flex space-x-1 text-brand-gold mb-4">
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <p class="text-light-grey text-sm italic leading-relaxed mb-6">
+                                    "Ordered homemade almond and dark truffles from Keyaan Chocolates for our family celebration — fresh, pure, and truly handmade!"
+                                </p>
+                            </div>
+                            <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-white text-base">Priya Sharma</p>
+                                    <p class="text-xs text-warm-grey">Keyaan Handmade Chocolates</p>
+                                </div>
+                                <span class="text-[0.65rem] bg-brand-gold/10 text-brand-gold px-2.5 py-1 rounded border border-brand-gold/20">Verified 5★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="glass-card p-8 rounded-2xl h-full flex flex-col justify-between">
+                            <div>
+                                <div class="flex space-x-1 text-brand-gold mb-4">
+                                    <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                </div>
+                                <p class="text-light-grey text-sm italic leading-relaxed mb-6">
+                                    "As a construction vendor, partnering with ZynGroups gives us steady commercial projects with crystal-clear design drawings and smooth timelines."
+                                </p>
+                            </div>
+                            <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-white text-base">Venkatesh Reddy</p>
+                                    <p class="text-xs text-warm-grey">Commercial Vendor Partner</p>
+                                </div>
+                                <span class="text-[0.65rem] bg-brand-gold/10 text-brand-gold px-2.5 py-1 rounded border border-brand-gold/20">Verified 5★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="test-dots" class="flex justify-center items-center space-x-2 mt-8"></div>
+        </div>
+    </section>
+
+    <!-- 14. FREQUENTLY ASKED QUESTIONS (FAQ) ACCORDION -->
+    <section id="faq" class="py-24 bg-brand-black border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <i data-lucide="help-circle" class="w-4 h-4"></i>
+                    <span>FREQUENTLY ASKED QUESTIONS</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Everything You Need to <span class="text-gold-gradient">Know.</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <div class="faq-item glass-card rounded-xl p-6">
+                    <button class="faq-question w-full flex justify-between items-center text-left text-base md:text-lg font-semibold text-white">
+                        <span>How does ZynGroups operate as a Construction Consultancy &amp; Vendor Hub?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-brand-gold w-5 h-5 flex-shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-answer mt-3 text-sm text-warm-grey leading-relaxed">
+                        Having evolved from years of direct field execution, ZynGroups now acts as a dedicated Project Consultancy for Turnkey Residential &amp; Commercial Projects. We manage client designs, BOQ estimation, and assign specialized work packages (Civil, Builder Interiors, Inner PVC, UPVC, Glass &amp; Aluminium) to vetted vendors under strict ZynGroups supervision.
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card rounded-xl p-6">
+                    <button class="faq-question w-full flex justify-between items-center text-left text-base md:text-lg font-semibold text-white">
+                        <span>Do you handle Interiors, Design Packages, and Inner PVC for Builders?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-brand-gold w-5 h-5 flex-shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-answer mt-3 text-sm text-warm-grey leading-relaxed">
+                        Yes! We create full interior concepts, modular spaces, sample flats, fluted Inner PVC wall paneling, waterproof PVC ceilings, and architectural UPVC &amp; glass installations tailored for builders and commercial developers.
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card rounded-xl p-6">
+                    <button class="faq-question w-full flex justify-between items-center text-left text-base md:text-lg font-semibold text-white">
+                        <span>How do I visit Zain Institute for courses &amp; career programs?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-brand-gold w-5 h-5 flex-shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-answer mt-3 text-sm text-warm-grey leading-relaxed">
+                        Click any Zain Institute button on this website to visit <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-brand-gold underline font-semibold">https://www.zaininstitute.org/</a> directly, or visit Trunk Road (Beside KLM Fashions, Nellore).
+                    </div>
+                </div>
+
+                <div class="faq-item glass-card rounded-xl p-6">
+                    <button class="faq-question w-full flex justify-between items-center text-left text-base md:text-lg font-semibold text-white">
+                        <span>How can I place an order for Keyaan Handmade &amp; Homemade Chocolates?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-brand-gold w-5 h-5 flex-shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-answer mt-3 text-sm text-warm-grey leading-relaxed">
+                        Click <a href="keyaan-chocolates.html" class="text-brand-gold underline font-semibold">Keyaan Chocolates</a> to open our dedicated Homemade Chocolates Order Page, pick your fresh batch collection, customize box quantity, and send your order directly on WhatsApp (+91 95052 94735).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. STRONG CALL TO ACTION SECTION -->
+    <section id="cta-section" class="py-24 relative bg-cover bg-center overflow-hidden" style="background-image: url('assets/images/cta_bg.jpg');">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-black/80 via-black/45 to-brand-black/90"></div>
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <div class="w-16 h-16 mx-auto mb-6 p-3 rounded-2xl bg-brand-charcoal/90 border border-brand-gold/40 shadow-[0_0_30px_rgba(212,175,55,0.3)]">
+                <img src="assets/logo-icon.svg" alt="ZYN GROUPS" class="w-full h-full object-contain">
+            </div>
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Partner With <span class="text-gold-gradient">ZYN GROUPS.</span>
+            </h2>
+            <p class="text-warm-grey text-base md:text-lg max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Launch Turnkey &amp; Commercial projects with our consultancy network, empower careers at Zain Institute, or order fresh homemade batches from Keyaan Chocolates.
+            </p>
+            <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4">
+                <a href="#contact" class="btn-gold px-8 py-4 text-sm uppercase tracking-wider">
+                    Consult With Us
+                </a>
+                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="btn-outline px-7 py-4 text-sm uppercase tracking-wider flex items-center justify-center space-x-2">
+                    <span>Zain Institute</span>
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                </a>
+                <a href="keyaan-chocolates.html" class="btn-outline px-7 py-4 text-sm uppercase tracking-wider flex items-center justify-center space-x-2">
+                    <span>Keyaan Chocolates</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. CONTACT SECTION WITH DIRECT WHATSAPP BRIDGE -->
+    <section id="contact" class="py-24 bg-brand-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
+            
+            <!-- Left: Verified Nellore Contact Information -->
+            <div>
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                    <span>OFFICIAL HEADQUARTERS</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-6">Get In Touch</h2>
+                <p class="text-warm-grey mb-10 font-light leading-relaxed">
+                    Reach ZYN GROUPS in Nellore for Turnkey &amp; Commercial Project Consultancy, Builder Interiors &amp; Inner PVC, Vendor Partnerships, Zain Institute admissions, or Keyaan Homemade Chocolates.
+                </p>
+                
+                <div class="space-y-6 mb-10">
+                    <div class="glass-card p-5 rounded-xl flex items-start space-x-4 border-l-2 border-l-brand-gold">
+                        <div class="w-12 h-12 bg-brand-black rounded-full flex items-center justify-center flex-shrink-0 border border-brand-gold/30">
+                            <i data-lucide="building-2" class="text-brand-gold w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider">Group &amp; Consultancy Divisions</p>
+                            <p class="text-white font-heading text-xl font-bold">ZYN GROUPS</p>
+                            <p class="text-brand-gold text-xs font-medium">Turnkey &amp; Commercial Builders · Zain Institute · Keyaan Chocolates</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-5 rounded-xl flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-brand-black rounded-full flex items-center justify-center flex-shrink-0 border border-brand-gold/30">
+                            <i data-lucide="phone" class="text-brand-gold w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mb-1">Phone, WhatsApp &amp; Email</p>
+                            <a href="tel:+919505294735" class="text-white font-semibold text-lg block hover:text-brand-gold transition-colors">+91 95052 94735</a>
+                            <a href="mailto:zaininstitute.info@gmail.com" class="text-warm-grey font-medium text-sm block hover:text-brand-gold transition-colors mt-1">zaininstitute.info@gmail.com</a>
+                            <p class="text-[0.72rem] text-warm-grey/75 mt-1">Mon – Sat: 9:00 AM – 7:30 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card p-5 rounded-xl flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-brand-black rounded-full flex items-center justify-center flex-shrink-0 border border-brand-gold/30">
+                            <i data-lucide="map-pin" class="text-brand-gold w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-warm-grey text-xs uppercase tracking-wider mb-1">Nellore Office &amp; Campus</p>
+                            <p class="text-white font-medium leading-relaxed text-sm">
+                                2nd Floor, Upstairs of Spider Showroom,<br>
+                                D.No 17, 1-91, Trunk Road (Beside KLM Fashions),<br>
+                                Nellore, Andhra Pradesh – 524001.
+                            </p>
+                            <div class="flex flex-wrap gap-4 mt-2">
+                                <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1 text-xs text-brand-gold hover:text-brand-gold-light font-semibold">
+                                    <span>Zain Institute Portal</span>
+                                    <i data-lucide="external-link" class="w-3 h-3"></i>
+                                </a>
+                                <a href="keyaan-chocolates.html" class="inline-flex items-center space-x-1 text-xs text-brand-gold hover:text-brand-gold-light font-semibold">
+                                    <span>Keyaan Chocolates Orders</span>
+                                    <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Map Embed -->
+                <div class="rounded-xl overflow-hidden border border-white/10 h-56 shadow-2xl">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862.073!2d79.9867!3d14.4426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDI2JzMzLjQiTiA3OcKwNTknMTIuMSJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="opacity-80 hover:opacity-100 transition-opacity"></iframe>
+                </div>
+            </div>
+            
+            <!-- Right: Contact Form -->
+            <div class="glass-card p-8 md:p-12 rounded-2xl border border-brand-gold/30 shadow-[0_20px_60px_rgba(0,0,0,0.8)]">
+                <div class="mb-6">
+                    <h3 class="font-heading text-2xl font-bold text-white">Send an Inquiry</h3>
+                    <p class="text-warm-grey text-xs mt-1">Request a Turnkey/Commercial quote, join as a vendor, or inquire about any ZynGroups service.</p>
+                </div>
+                
+                <form id="contact-form" class="space-y-5">
+                    <div>
+                        <label for="form-name" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Full Name *</label>
+                        <input type="text" id="form-name" required placeholder="e.g. Ramesh Reddy" class="form-input text-sm">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="form-phone" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Phone Number *</label>
+                            <input type="tel" id="form-phone" required placeholder="+91 95052 94735" class="form-input text-sm">
+                        </div>
+                        <div>
+                            <label for="form-email" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Email (Optional)</label>
+                            <input type="email" id="form-email" placeholder="name@example.com" class="form-input text-sm">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="form-product" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Service / Inquiry Type</label>
+                        <select id="form-product" class="form-select text-sm font-medium">
+                            <option value="Turnkey &amp; Commercial Projects">Turnkey &amp; Commercial Projects</option>
+                            <option value="Interiors &amp; Designs for Builders">Interiors &amp; Designs for Builders</option>
+                            <option value="Inner PVC, UPVC &amp; Glass Works">Inner PVC, UPVC &amp; Glass Works</option>
+                            <option value="Vendor Partnership / Project Allocation">Vendor Partnership / Project Allocation</option>
+                            <option value="Zain Institute (Courses &amp; Workforce)">Zain Institute (Courses &amp; Workforce)</option>
+                            <option value="Keyaan Chocolates (Homemade Orders)">Keyaan Chocolates (Homemade Orders)</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="form-message" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Message</label>
+                        <textarea id="form-message" rows="3" placeholder="Describe your Turnkey/Commercial project, builder interiors, vendor expertise, or custom inquiry..." class="form-textarea text-sm"></textarea>
+                    </div>
+                    
+                    <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                        <button type="button" id="form-submit-whatsapp" class="flex-1 py-3.5 bg-[#25D366] hover:bg-[#128C7E] text-white font-semibold rounded-lg transition-all flex items-center justify-center space-x-2 text-sm shadow-lg">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Send Direct via WhatsApp</span>
+                        </button>
+                        <button type="submit" id="form-submit-direct" class="flex-1 form-submit py-3.5 text-sm uppercase tracking-wider">
+                            Submit Inquiry
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17. ULTRA-LUXURY FOOTER -->
+    <footer id="footer" class="bg-[#070707] border-t border-white/10 pt-20 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <!-- Col 1: Brand Info -->
+                <div>
+                    <a href="#hero" class="block mb-6 group">
+                        <img src="assets/logo.svg" alt="ZYN GROUPS" class="h-12 md:h-14 w-auto object-contain transition-transform group-hover:scale-[1.02]">
+                    </a>
+                    <p class="text-warm-grey text-xs leading-relaxed mb-6">
+                        ZYN GROUPS — Project Consultancy for Turnkey &amp; Commercial Constructions, Builder Interiors &amp; Inner PVC, Zain Institute &amp; Keyaan Homemade Chocolates.
+                    </p>
+                    <div class="flex space-x-2.5 mb-6">
+                        <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-brand-charcoal border border-white/10 flex items-center justify-center text-brand-gold hover:border-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all transform hover:scale-110" aria-label="Zain Institute Website" title="Visit Zain Institute">
+                            <i data-lucide="globe" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/919505294735" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-brand-charcoal border border-white/10 flex items-center justify-center text-brand-gold hover:border-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all transform hover:scale-110" aria-label="WhatsApp" title="Chat on WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                        <a href="mailto:zaininstitute.info@gmail.com" class="w-9 h-9 rounded-full bg-brand-charcoal border border-white/10 flex items-center justify-center text-brand-gold hover:border-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all transform hover:scale-110" aria-label="Email" title="Email Us">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </a>
+                        <a href="tel:+919505294735" class="w-9 h-9 rounded-full bg-brand-charcoal border border-white/10 flex items-center justify-center text-brand-gold hover:border-brand-gold hover:bg-brand-gold hover:text-brand-black transition-all transform hover:scale-110" aria-label="Call" title="Call +91 95052 94735">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <div class="text-[0.68rem] text-warm-grey/80 border-t border-white/5 pt-3">
+                        Built by <strong class="text-brand-gold font-semibold tracking-wide">IIITIHAS UNIVERSAL PVT LTD</strong>
+                    </div>
+                </div>
+                
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-xs border-b border-brand-gold/30 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#hero" class="text-warm-grey hover:text-brand-gold transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-warm-grey hover:text-brand-gold transition-colors">Our Services</a></li>
+                        <li><a href="#about" class="text-warm-grey hover:text-brand-gold transition-colors">Consultancy &amp; Vendors</a></li>
+                        <li><a href="#products" class="text-warm-grey hover:text-brand-gold transition-colors">Builders, Interiors &amp; PVC</a></li>
+                        <li><a href="#gallery" class="text-warm-grey hover:text-brand-gold transition-colors">Projects Portfolio</a></li>
+                        <li><a href="#contact" class="text-warm-grey hover:text-brand-gold transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3: Our Services -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-xs border-b border-brand-gold/30 pb-2 inline-block">Our Services</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#products" class="text-warm-grey hover:text-brand-gold transition-colors">Turnkey &amp; Commercial Projects</a></li>
+                        <li><a href="#products" class="text-warm-grey hover:text-brand-gold transition-colors">Interiors &amp; Inner PVC Works</a></li>
+                        <li>
+                            <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-brand-gold-soft hover:text-brand-gold transition-colors inline-flex items-center gap-1">
+                                <span>Zain Institute</span>
+                                <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="keyaan-chocolates.html" class="text-brand-gold-soft hover:text-brand-gold transition-colors inline-flex items-center gap-1">
+                                <span>Keyaan Chocolates (Homemade)</span>
+                                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                            </a>
+                        </li>
+                        <li><a href="#contact" data-select-service="Vendor Partnership / Project Allocation" class="text-warm-grey hover:text-brand-gold transition-colors">Vendor Project Allocation</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4: Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-5 uppercase tracking-wider text-xs border-b border-brand-gold/30 pb-2 inline-block">Contact Info</h4>
+                    <ul class="space-y-3.5 text-xs">
+                        <li class="flex items-start space-x-2.5">
+                            <i data-lucide="map-pin" class="text-brand-gold w-4 h-4 flex-shrink-0 mt-0.5"></i>
+                            <span class="text-warm-grey leading-relaxed">2nd Floor, Upstairs of Spider Showroom, D.No 17, 1-91, Trunk Road (Beside KLM Fashions), Nellore – 524001.</span>
+                        </li>
+                        <li class="flex items-center space-x-2.5">
+                            <i data-lucide="phone" class="text-brand-gold w-4 h-4 flex-shrink-0"></i>
+                            <a href="tel:+919505294735" class="text-white hover:text-brand-gold transition-colors font-semibold">+91 95052 94735</a>
+                        </li>
+                        <li class="flex items-center space-x-2.5">
+                            <i data-lucide="mail" class="text-brand-gold w-4 h-4 flex-shrink-0"></i>
+                            <a href="mailto:zaininstitute.info@gmail.com" class="text-warm-grey hover:text-brand-gold transition-colors">zaininstitute.info@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Copyright & Agency Attribution Bar -->
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-warm-grey/80 gap-4">
+                <p>© 2026 ZYN GROUPS. All Rights Reserved.</p>
+                
+                <div class="flex items-center space-x-2 px-4 py-1.5 rounded-full bg-brand-charcoal/80 border border-brand-gold/30 shadow-sm">
+                    <span class="text-warm-grey text-[0.72rem]">Built by</span>
+                    <span class="font-semibold text-brand-gold text-[0.75rem] tracking-wider uppercase">IIITIHAS UNIVERSAL PVT LTD</span>
+                </div>
+
+                <div class="flex space-x-6 text-[0.7rem] text-warm-grey/60">
+                    <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold transition-colors">Zain Institute</a>
+                    <a href="keyaan-chocolates.html" class="hover:text-brand-gold transition-colors">Keyaan Chocolates</a>
+                    <a href="#contact" class="hover:text-brand-gold transition-colors">Nellore, AP</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <a href="https://wa.me/919505294735" target="_blank" id="whatsapp-float" aria-label="Chat With Us" class="shadow-2xl">
+        <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+        <div class="whatsapp-tooltip">Chat With Us</div>
+    </a>
+    
+    <a href="tel:+919505294735" id="call-float" aria-label="Call Now" class="md:hidden">
+        <i data-lucide="phone" class="w-6 h-6 fill-current"></i>
+    </a>
 
     <!-- Scripts -->
-    <!-- GSAP Core -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <!-- GSAP ScrollTrigger -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <!-- Three.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
-    <!-- Custom Script -->
+    <script>lucide.createIcons();</script>
     <script src="script.js"></script>
 </body>
 </html>
-

@@ -1,0 +1,21 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# Legacy card extraction artifacts (not used by ZynGroups)
+assets/auto_cropped_logo.png
+assets/crop_option_*.jpg
+assets/exact_*.png
+assets/logo_area_*.jpg
+assets/logo_crop_test.jpg
+assets/logo_*_extracted.png
+assets/prime-frames-*.png
+assets/rot90*.jpg
+assets/rot270*.jpg
+assets/top_half.jpg
+assets/visiting_card_upright.jpg

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyaan Chocolates | 100% Handmade &amp; Homemade Chocolates · ZYN GROUPS</title>
+    <meta name="description" content="Keyaan Chocolates by ZYN GROUPS — 100% handmade and homemade chocolates freshly prepared to order in Nellore. Custom gift boxes, roasted nut pralines, dark truffles, wedding favors &amp; corporate hampers.">
+    <meta name="theme-color" content="#0B0B0B">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'brand-black': '#0B0B0B',
+                    'brand-charcoal': '#171717',
+                    'brand-gold': '#D4AF37',
+                    'brand-gold-soft': '#E5C76B',
+                    'brand-gold-light': '#FFF0A5',
+                    'warm-grey': '#A8A8A8',
+                    'light-grey': '#EDEDED',
+                },
+                fontFamily: {
+                    'heading': ['"Playfair Display"', 'Georgia', 'serif'],
+                    'body': ['Inter', 'sans-serif'],
+                }
+            }
+        }
+    }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-body antialiased bg-brand-black text-light-grey overflow-x-hidden relative">
+
+    <!-- TOP BAR -->
+    <div class="bg-[#111111] border-b border-white/5 py-2 px-6 text-xs text-warm-grey hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-5">
+                <a href="index.html" class="text-brand-gold-soft hover:text-brand-gold flex items-center space-x-1.5 transition-colors">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+                    <span>Part of ZYN GROUPS</span>
+                </a>
+                <span class="text-white/20">|</span>
+                <span>100% Fresh Handmade &amp; Homemade Chocolates Crafted Strictly to Order</span>
+            </div>
+            <div class="flex items-center space-x-4 font-medium">
+                <a href="tel:+919505294735" class="text-brand-gold hover:text-brand-gold-light flex items-center space-x-1 transition-colors">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                    <span>+91 95052 94735</span>
+                </a>
+                <a href="mailto:zaininstitute.info@gmail.com" class="text-warm-grey hover:text-white transition-colors">zaininstitute.info@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY NAVIGATION -->
+    <nav id="navbar" class="sticky top-0 w-full z-50 transition-all duration-300 py-3.5 px-4 xl:px-6">
+        <div class="max-w-7xl mx-auto px-2 sm:px-4 flex justify-between items-center gap-4">
+            <a href="index.html" class="flex items-center space-x-2.5 group py-1 flex-shrink-0">
+                <img src="assets/logo-icon.svg" alt="ZYN GROUPS" class="h-9 w-9 object-contain transition-transform group-hover:scale-105">
+                <div>
+                    <p class="font-heading text-base xl:text-lg font-bold text-gold-gradient tracking-wider leading-none">KEYAAN CHOCOLATES</p>
+                    <p class="text-[0.6rem] uppercase tracking-[0.18em] text-warm-grey mt-1">Handmade &amp; Homemade · ZynGroups</p>
+                </div>
+            </a>
+
+            <div class="hidden xl:flex space-x-5 items-center text-[0.82rem] font-medium whitespace-nowrap">
+                <a href="index.html" class="nav-link-custom text-warm-grey hover:text-brand-gold transition-colors">← ZynGroups Home</a>
+                <a href="#kc-story" class="nav-link-custom hover:text-brand-gold transition-colors">Our Craft</a>
+                <a href="#kc-collections" class="nav-link-custom hover:text-brand-gold transition-colors">Chocolate Menu</a>
+                <a href="#kc-process" class="nav-link-custom hover:text-brand-gold transition-colors">Order Process</a>
+                <a href="#kc-order" class="nav-link-custom text-brand-gold font-semibold hover:text-brand-gold-light transition-colors">Place Order</a>
+            </div>
+
+            <div class="hidden sm:flex items-center space-x-2.5 ml-auto xl:ml-3 pl-4 border-l border-white/10 flex-shrink-0 whitespace-nowrap">
+                <a href="#kc-order" class="text-[0.7rem] uppercase tracking-wider font-semibold px-3 py-2 rounded border border-brand-gold/40 text-brand-gold hover:bg-brand-gold/10 transition-all">
+                    Custom Box
+                </a>
+                <a href="https://wa.me/919505294735" target="_blank" class="btn-gold px-3.5 py-2 text-[0.7rem] uppercase tracking-wider flex items-center space-x-1.5">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                    <span>WhatsApp Order</span>
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="xl:hidden text-white hover:text-brand-gold transition-colors p-2 flex-shrink-0" aria-label="Toggle Navigation">
+                <i data-lucide="menu" class="menu-icon w-6 h-6"></i>
+                <i data-lucide="x" class="close-icon w-6 h-6 hidden"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="xl:hidden absolute top-full left-0 w-full bg-brand-charcoal/95 backdrop-blur-xl border-t border-white/10 px-6 py-6 shadow-2xl flex flex-col space-y-4">
+            <a href="index.html" class="text-base font-medium text-brand-gold-soft hover:text-brand-gold transition-colors">← Back to ZynGroups</a>
+            <a href="#kc-story" class="text-base font-medium hover:text-brand-gold transition-colors">Our Craft</a>
+            <a href="#kc-collections" class="text-base font-medium hover:text-brand-gold transition-colors">Chocolate Menu &amp; Boxes</a>
+            <a href="#kc-process" class="text-base font-medium hover:text-brand-gold transition-colors">Fresh Order Process</a>
+            <a href="#kc-order" class="text-base font-medium text-brand-gold font-semibold hover:text-brand-gold-light transition-colors">Order Custom Batch</a>
+            <div class="pt-4 border-t border-white/10 flex flex-col space-y-3">
+                <a href="https://wa.me/919505294735" target="_blank" class="bg-[#25D366] text-white py-3 rounded text-center text-sm font-semibold">Order on WhatsApp</a>
+                <a href="tel:+919505294735" class="btn-gold py-3 text-center text-sm">Call +91 95052 94735</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="kc-hero" class="relative min-h-[90vh] flex items-center justify-center pt-20 pb-20 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('assets/images/service_keyaan_chocolates.jpg')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/75 to-black/55"></div>
+
+        <div class="hero-line hero-line-1"></div>
+        <div class="hero-line hero-line-2"></div>
+        <div class="hero-line hero-line-3"></div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto flex flex-col items-center">
+            <div class="reveal mb-6 inline-flex items-center space-x-3 px-4 py-2 rounded-full bg-brand-charcoal/85 border border-brand-gold/40 backdrop-blur-md shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+                <i data-lucide="heart-handshake" class="w-4 h-4 text-brand-gold"></i>
+                <span class="text-xs uppercase tracking-[0.22em] text-brand-gold-light font-semibold">100% Handmade &amp; Homemade · Prepared Fresh on Order</span>
+            </div>
+
+            <p class="reveal delay-1 font-heading text-brand-gold text-lg md:text-2xl tracking-[0.25em] mb-3 uppercase">KEYAAN CHOCOLATES</p>
+            <h1 class="reveal delay-2 font-heading text-4xl sm:text-6xl md:text-7xl text-white font-bold leading-[1.1] mb-6">
+                HANDMADE PURITY. <br><span class="text-gold-gradient gold-shimmer-text">HOMEMADE LUXURY.</span>
+            </h1>
+
+            <p class="reveal delay-3 text-light-grey/90 text-base md:text-xl max-w-3xl mb-10 font-light leading-relaxed">
+                Every batch of <strong class="text-white">Keyaan Chocolates</strong> is carefully handmade at home with rich cocoa, hand-roasted almonds, pistachios, natural flavors, and zero commercial preservatives — freshly crafted exclusively when you place your order.
+            </p>
+
+            <div class="reveal delay-4 flex flex-col sm:flex-row flex-wrap justify-center gap-4 w-full sm:w-auto">
+                <a href="#kc-collections" class="btn-gold px-8 py-4 text-sm uppercase tracking-wider text-center">
+                    Explore Homemade Menu
+                </a>
+                <a href="#kc-order" class="btn-outline px-8 py-4 text-sm uppercase tracking-wider text-center">
+                    Customize Your Order
+                </a>
+                <a href="https://wa.me/919505294735" target="_blank" class="px-6 py-4 bg-[#25D366]/20 border border-[#25D366]/50 text-[#25D366] hover:bg-[#25D366] hover:text-white rounded-lg text-sm font-semibold transition-all flex items-center justify-center space-x-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Order on WhatsApp</span>
+                </a>
+            </div>
+
+            <!-- Fresh Homemade Highlights -->
+            <div class="reveal delay-5 mt-16 w-full max-w-4xl grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-xl md:text-2xl font-heading font-bold text-brand-gold">100%</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Handmade &amp; Homemade</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-xl md:text-2xl font-heading font-bold text-brand-gold">Fresh Batch</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Crafted Only on Order</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-xl md:text-2xl font-heading font-bold text-brand-gold">Zero</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Harsh Preservatives</p>
+                </div>
+                <div class="glass-card-static p-4 rounded-xl text-center">
+                    <p class="text-xl md:text-2xl font-heading font-bold text-brand-gold">Custom</p>
+                    <p class="text-xs text-warm-grey uppercase tracking-wider mt-1">Events &amp; Gift Boxes</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- OUR HOMEMADE STORY SECTION -->
+    <section id="kc-story" class="py-24 bg-brand-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal relative">
+                <div class="absolute -inset-4 border-2 border-brand-gold/30 rounded-2xl pointer-events-none transform -rotate-1"></div>
+                <div class="relative z-10 rounded-xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.9)] border border-white/10">
+                    <img src="assets/images/keyaan_handmade_box.jpg" alt="Keyaan Handmade and Homemade Chocolate Box" class="w-full h-[480px] object-cover hover:scale-105 transition-transform duration-700">
+                    <div class="absolute bottom-0 inset-x-0 p-6 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent">
+                        <p class="text-brand-gold font-heading text-lg font-bold">Small-Batch Kitchen · Nellore</p>
+                        <p class="text-xs text-warm-grey">Tempered by hand · Packed fresh for every customer order</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal delay-2">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                    <span>THE KEYAAN DIFFERENCE</span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold mb-6 text-white leading-tight">
+                    Crafted in Our Kitchen. <br><span class="text-gold-gradient">Made Fresh Just for You.</span>
+                </h2>
+                <p class="text-warm-grey text-base md:text-lg mb-8 font-light leading-relaxed">
+                    Unlike factory chocolates that sit on shelves for months, <strong class="text-white">Keyaan Chocolates</strong> operates strictly as a bespoke <strong class="text-brand-gold-soft">handmade &amp; homemade chocolaterie</strong>. Every bar, truffle, and nutty cluster is tempered, filled, and boxed fresh after you place an order — preserving silky aroma, crisp snap, and wholesome homemade goodness.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
+                    <div class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold">
+                        <h4 class="text-white font-heading font-bold text-lg mb-1">Pure Ingredients</h4>
+                        <p class="text-warm-grey text-xs leading-relaxed">Selected cocoa blends, fresh cream ganache, roasted almonds, cashews &amp; Iranian pistachios.</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold">
+                        <h4 class="text-white font-heading font-bold text-lg mb-1">Tailored Sweetness</h4>
+                        <p class="text-warm-grey text-xs leading-relaxed">Choose dark, classic milk, caramelized white, or low-sugar options personalized to your taste.</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold">
+                        <h4 class="text-white font-heading font-bold text-lg mb-1">Wedding &amp; Event Boxes</h4>
+                        <p class="text-warm-grey text-xs leading-relaxed">Custom ribbon finishes, wedding monograms, baby shower themes, and festive gift baskets.</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-xl border-l-2 border-l-brand-gold">
+                        <h4 class="text-white font-heading font-bold text-lg mb-1">Corporate &amp; Bulk Orders</h4>
+                        <p class="text-warm-grey text-xs leading-relaxed">Executive hospitality boxes and bulk festive orders across Nellore with prompt delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HANDMADE & HOMEMADE MENU COLLECTIONS -->
+    <section id="kc-collections" class="py-24 bg-brand-charcoal border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 text-brand-gold uppercase tracking-[0.25em] text-xs font-semibold mb-3">
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                    <span>MADE FRESH TO ORDER</span>
+                    <span class="w-8 h-[1px] bg-brand-gold"></span>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mb-4">
+                    Handmade Chocolate <span class="text-gold-gradient">Collections.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Pick your favorite homemade assortment below to pre-fill your custom order box.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- 1 -->
+                <div class="product-card reveal h-[420px] group">
+                    <img src="assets/images/service_keyaan_chocolates.jpg" alt="Signature Homemade Dark Truffles" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">₹650 · Box of 12 Pieces</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">Homemade Dark Truffles</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Rich 70% cocoa shells with velvety hand-whipped dark chocolate ganache inside.</p>
+                        <a href="#kc-order" data-select-chocolate="dark-truffles" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Order This Box</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="product-card reveal delay-1 h-[420px] group">
+                    <img src="assets/images/keyaan_handmade_box.jpg" alt="Roasted Almond &amp; Hazelnut Pralines" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">₹750 · Box of 12 Pieces</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">Roasted Nut Praline Clusters</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Slow-roasted whole almonds, crunchy hazelnuts, and homemade cocoa couverture.</p>
+                        <a href="#kc-order" data-select-chocolate="almond-praline" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Order This Box</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="product-card reveal delay-2 h-[420px] group">
+                    <img src="assets/images/service_keyaan_chocolates.jpg" alt="Milk and Homemade Caramel Bites" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">₹600 · Box of 12 Pieces</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">Milk &amp; Homemade Caramel</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Creamy classic milk chocolate filled with slow-simmered sea salt butter caramel.</p>
+                        <a href="#kc-order" data-select-chocolate="milk-caramel" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Order This Box</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="product-card reveal h-[420px] group">
+                    <img src="assets/images/keyaan_handmade_box.jpg" alt="Royal Dry Fruit Medallions" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">₹850 · Box of 15 Pieces</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">Dry Fruit &amp; Pistachio Medallions</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Topped with toasted cashews, pistachios, cranberries, and aromatic rose petals.</p>
+                        <a href="#kc-order" data-select-chocolate="royal-dryfruit" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Order This Box</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="product-card reveal delay-1 h-[420px] group">
+                    <img src="assets/images/service_keyaan_chocolates.jpg" alt="24K Gold Luxury Assortment" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">₹1,250 · Signature 18 Pieces</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">24K Gold Luxury Gift Box</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Curated gourmet assortment crowned with edible gold leaf for milestone celebrations.</p>
+                        <a href="#kc-order" data-select-chocolate="gold-assortment" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Order This Box</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="product-card reveal delay-2 h-[420px] group">
+                    <img src="assets/images/keyaan_handmade_box.jpg" alt="Wedding and Corporate Bulk Hampers" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 inset-x-0 p-7 z-20 transition-transform duration-500 group-hover:translate-y-[-6px]">
+                        <span class="text-[0.68rem] uppercase tracking-widest text-brand-gold font-bold">Custom Bulk &amp; Event Rates</span>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-2 mt-1">Wedding &amp; Corporate Orders</h3>
+                        <p class="text-warm-grey text-xs mb-5 leading-relaxed">Made-to-order return favors, Nikah/wedding trays &amp; branded corporate gifting boxes.</p>
+                        <a href="#kc-order" data-select-chocolate="event-bulk" class="text-brand-gold font-semibold text-xs inline-flex items-center group-hover:text-white transition-colors">
+                            <span>Request Bulk Quote</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW FRESH ORDERS WORK -->
+    <section id="kc-process" class="py-20 bg-brand-black border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-brand-gold font-semibold">FRESH-ON-ORDER PROMISE</span>
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-white mt-2">
+                    From Our Kitchen to <span class="text-gold-gradient">Your Hands.</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="service-step glass-card p-7 rounded-xl">
+                    <span class="text-4xl font-heading font-black text-brand-gold/25 block mb-3">01</span>
+                    <h4 class="font-heading text-lg font-bold text-white mb-2">Choose Flavors &amp; Box</h4>
+                    <p class="text-warm-grey text-xs leading-relaxed">Select dark, milk, roasted dry fruit, or custom assorted homemade packs.</p>
+                </div>
+                <div class="service-step glass-card p-7 rounded-xl">
+                    <span class="text-4xl font-heading font-black text-brand-gold/25 block mb-3">02</span>
+                    <h4 class="font-heading text-lg font-bold text-white mb-2">Confirm Custom Order</h4>
+                    <p class="text-warm-grey text-xs leading-relaxed">Send your order details on WhatsApp with occasion date &amp; message note.</p>
+                </div>
+                <div class="service-step glass-card p-7 rounded-xl">
+                    <span class="text-4xl font-heading font-black text-brand-gold/25 block mb-3">03</span>
+                    <h4 class="font-heading text-lg font-bold text-white mb-2">Handcrafted Fresh</h4>
+                    <p class="text-warm-grey text-xs leading-relaxed">We prepare your handmade chocolates fresh within 24–48 hours — zero shelf stock.</p>
+                </div>
+                <div class="service-step glass-card p-7 rounded-xl">
+                    <span class="text-4xl font-heading font-black text-brand-gold/25 block mb-3">04</span>
+                    <h4 class="font-heading text-lg font-bold text-white mb-2">Gift-Wrapped Delivery</h4>
+                    <p class="text-warm-grey text-xs leading-relaxed">Delivered chilled &amp; luxury ribbon-packed across Nellore or ready for pickup.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE ORDER BUILDER & CUSTOM ORDER FORM -->
+    <section id="kc-order" class="py-24 bg-brand-charcoal border-t border-white/5 relative ambient-glow-gold">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-brand-gold font-semibold">PLACE A FRESH ORDER</span>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-white mt-2 mb-4">
+                    Order Your <span class="text-gold-gradient">Handmade Batch.</span>
+                </h2>
+                <p class="text-warm-grey text-base font-light">
+                    Configure your box quantity for instant pricing, or fill the quick order form to schedule delivery with Keyaan Chocolates.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <!-- Left: Quick Box Estimator -->
+                <div class="glass-card p-8 md:p-10 rounded-2xl border border-brand-gold/30 shadow-2xl space-y-6">
+                    <h3 class="font-heading text-2xl font-bold text-white">1. Configure Homemade Order</h3>
+
+                    <div>
+                        <label for="kc-box-type" class="block text-xs uppercase tracking-wider text-warm-grey mb-2">Chocolate Collection</label>
+                        <select id="kc-box-type" class="form-select text-sm font-medium">
+                            <option value="dark-truffles">Signature Homemade Dark Truffles (12 Pcs — ₹650)</option>
+                            <option value="almond-praline">Roasted Almond &amp; Hazelnut Pralines (12 Pcs — ₹750)</option>
+                            <option value="milk-caramel">Classic Milk &amp; Homemade Caramel Bites (12 Pcs — ₹600)</option>
+                            <option value="royal-dryfruit">Royal Dry Fruit &amp; Pistachio Medallions (15 Pcs — ₹850)</option>
+                            <option value="gold-assortment">24K Gold-Dusted Luxury Gift Assortment (18 Pcs — ₹1,250)</option>
+                            <option value="event-bulk">Wedding / Corporate Custom Gift Box (From ₹520/box)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="kc-flavor-mix" class="block text-xs uppercase tracking-wider text-warm-grey mb-2">Taste &amp; Batch Preference</label>
+                        <select id="kc-flavor-mix" class="form-select text-sm font-medium">
+                            <option value="Balanced Milk &amp; Dark Homemade Mix">Balanced Milk &amp; Dark Homemade Mix</option>
+                            <option value="Rich Pure Dark Cocoa (Less Sugar)">Rich Pure Dark Cocoa (Less Sugar)</option>
+                            <option value="Extra Roasted Almonds &amp; Pistachios">Extra Roasted Almonds &amp; Pistachios</option>
+                            <option value="Kids Favorite Milk &amp; Caramel">Kids Favorite Milk &amp; Caramel</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label for="kc-qty-slider" class="text-xs uppercase tracking-wider text-warm-grey">Quantity of Boxes</label>
+                            <span id="kc-qty-value" class="text-brand-gold font-bold text-base">2 Boxes</span>
+                        </div>
+                        <input type="range" id="kc-qty-slider" min="1" max="50" step="1" value="2" class="custom-range-slider">
+                        <div class="flex justify-between text-[0.7rem] text-warm-grey mt-2">
+                            <span>1 Box (Personal)</span>
+                            <span>15 Boxes (Family / Party)</span>
+                            <span>50+ Boxes (Wedding / Event)</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-black/85 rounded-xl p-6 border border-brand-gold/30 text-center">
+                        <p class="text-xs uppercase tracking-widest text-brand-gold-soft">Estimated Order Total</p>
+                        <p id="kc-total-price" class="font-heading text-4xl font-bold text-brand-gold my-3">₹1,300</p>
+                        <p class="text-xs text-warm-grey mb-5">Freshly handmade after order confirmation · Bulk discounts apply on 25+ boxes.</p>
+                        <a id="kc-whatsapp-order-btn" href="https://wa.me/919505294735" target="_blank" class="w-full py-3.5 bg-[#25D366] hover:bg-[#128C7E] text-white font-semibold rounded-lg transition-all flex items-center justify-center space-x-2 text-sm shadow-lg">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Order Now on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Order Request Form -->
+                <div class="glass-card p-8 md:p-10 rounded-2xl border border-brand-gold/30 shadow-2xl">
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">2. Custom Event &amp; Delivery Request</h3>
+                    <p class="text-warm-grey text-xs mb-6">Need custom gift tags, specific delivery dates, or wedding hampers? Submit your request directly.</p>
+
+                    <form id="kc-order-form" class="space-y-5">
+                        <div>
+                            <label for="kc-name" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Your Name *</label>
+                            <input type="text" id="kc-name" required placeholder="e.g. Ayesha / Karthik" class="form-input text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="kc-phone" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">WhatsApp / Phone *</label>
+                                <input type="tel" id="kc-phone" required placeholder="+91 95052 94735" class="form-input text-sm">
+                            </div>
+                            <div>
+                                <label for="kc-occasion" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Occasion / Required Date</label>
+                                <input type="text" id="kc-occasion" placeholder="e.g. Birthday / Wedding / Weekend" class="form-input text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="kc-notes" class="block text-warm-grey text-xs uppercase tracking-wider mb-2">Flavor Notes &amp; Delivery Address</label>
+                            <textarea id="kc-notes" rows="4" placeholder="Tell us your favorite chocolates, gift message, or Nellore delivery address..." class="form-textarea text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit py-4 text-sm uppercase tracking-wider flex items-center justify-center space-x-2">
+                            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                            <span>Confirm Order via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (Includes Built by IIITIHAS UNIVERSAL PVT LTD) -->
+    <footer id="footer" class="bg-[#070707] border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="block mb-4">
+                        <img src="assets/logo.svg" alt="ZYN GROUPS" class="h-12 w-auto object-contain">
+                    </a>
+                    <p class="text-warm-grey text-xs leading-relaxed mb-4">
+                        <strong>Keyaan Chocolates</strong> — Handmade &amp; Homemade Chocolates crafted fresh to order. A signature venture of ZYN GROUPS, Nellore.
+                    </p>
+                    <div class="text-[0.68rem] text-warm-grey/80 border-t border-white/5 pt-3">
+                        Built by <strong class="text-brand-gold font-semibold tracking-wide">IIITIHAS UNIVERSAL PVT LTD</strong>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-xs border-b border-brand-gold/30 pb-2 inline-block">ZYN GROUPS Ventures</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html#products" class="text-warm-grey hover:text-brand-gold transition-colors">ZynGroups Builders &amp; Constructions</a></li>
+                        <li><a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="text-brand-gold-soft hover:text-brand-gold transition-colors">Zain Institute ↗</a></li>
+                        <li><a href="#kc-collections" class="text-warm-grey hover:text-brand-gold transition-colors">Keyaan Chocolates (Homemade Orders)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider text-xs border-b border-brand-gold/30 pb-2 inline-block">Order Desk</h4>
+                    <ul class="space-y-2.5 text-xs text-warm-grey">
+                        <li>2nd Floor, Upstairs of Spider Showroom, D.No 17, 1-91, Trunk Road (Beside KLM Fashions), Nellore – 524001.</li>
+                        <li>Phone / WhatsApp: <a href="tel:+919505294735" class="text-white font-semibold hover:text-brand-gold">+91 95052 94735</a></li>
+                        <li>Email: <a href="mailto:zaininstitute.info@gmail.com" class="hover:text-brand-gold">zaininstitute.info@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-warm-grey/80 gap-4">
+                <p>© 2026 Keyaan Chocolates · ZYN GROUPS. All Rights Reserved.</p>
+
+                <div class="flex items-center space-x-2 px-4 py-1.5 rounded-full bg-brand-charcoal/80 border border-brand-gold/30 shadow-sm">
+                    <span class="text-warm-grey text-[0.72rem]">Built by</span>
+                    <span class="font-semibold text-brand-gold text-[0.75rem] tracking-wider uppercase">IIITIHAS UNIVERSAL PVT LTD</span>
+                </div>
+
+                <div class="flex space-x-6 text-[0.7rem] text-warm-grey/60">
+                    <a href="index.html" class="hover:text-brand-gold transition-colors">ZynGroups Home</a>
+                    <a href="https://www.zaininstitute.org/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold transition-colors">Zain Institute</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP & CALL BUTTONS -->
+    <a href="https://wa.me/919505294735" target="_blank" id="whatsapp-float" aria-label="Order Chocolates on WhatsApp" class="shadow-2xl">
+        <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+        <div class="whatsapp-tooltip">Order Homemade Chocolates</div>
+    </a>
+
+    <a href="tel:+919505294735" id="call-float" aria-label="Call Now" class="md:hidden">
+        <i data-lucide="phone" class="w-6 h-6 fill-current"></i>
+    </a>
+
+    <script>lucide.createIcons();</script>
+    <script src="script.js"></script>
+</body>
+</html>
